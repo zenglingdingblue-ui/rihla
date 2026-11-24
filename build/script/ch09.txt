@@ -1,0 +1,153 @@
+#! ch09
+#title A Lot, They Say Here
+#zh 海边的人这样说
+#blurb Dubai for a day: three new ways to hear old words, and the sentence your calendar was born to say.
+#zhblurb 迪拜一日：三个老词的新听法，还有一句简直是为你的日程表而生的话。
+
+H: Feel that? The moment the door opened. Warm, and wet, and salty. That's the sea. We don't have that in Riyadh. My hair knows it before I do.
+H: Three countries in three days, Saeed. I've seen your calendar. It's not a calendar. It's a crime.
+- 0.8
+H: Before the day starts. Yesterday, in Amman, forty people on the phones. What did you say to them? God give you strength.
+Y 5.5 yateek
+A hala yateek
+H: And Omar asked if you were a Saudi. I'm half Saudi.
+Y 5 nusssaudi
+A hala nusssaudi
+H: The best half. He was right about that.
+- 0.9
+H: Now. Look up. Glass, and more glass, and above that, glass. This city was a fishing town when my grandfather was born. He likes to remind people of that. Usually people from here.
+H: And everything is happening at once, as usual. The big shopping festival is about to open. And since the autumn you can ride a train from here to Abu Dhabi. A real one, with passengers. In the Gulf. I never thought I would say that sentence.
+- 0.9
+H: Here's the man you came to see. White robe, perfectly pressed. White headscarf, not red and white like at home. That's how you know you've crossed a border. His name is Rashid. He's calm. People who move money for a living are always calm.
+S rashid: مرحبا الساع! شحالك؟ | marhaba as-saa'! shhaalak? | Welcome! How are you? | 欢迎！你好吗？
+H: You didn't know a single one of those words. And you still knew exactly what he asked. That's how far you've come.
+H: It's the same question as always. How are you? Riyadh says it like this.
+A hala keefalhaal
+H: And here, by the sea:
+N shhaalak
+A rashid shhaalak
+H: Hear the difference? Ours…
+A hala keefalhaal
+H: Theirs.
+A rashid shhaalak
+H: Your answer doesn't change. From Morocco to Oman, it's the same. Fine, thank God.
+Y 5 bkhair
+A hala bkhair
+S rashid: ما شاء الله! تتكلم عربي! وايد زين! | maa shaa' allah! titkallam arabi! waayid zain! | Wonderful! You speak Arabic! Very good! | 真不错！你会说阿语！非常好！
+H: He's impressed. You speak Arabic, he says. Very good. And that word near the end… that's the word of this city. My cousin lives here, and she uses it for everything. The traffic. The heat. Her feelings.
+N waayid
+A rashid waayid
+H: It means: a lot. Very. And you already have the Riyadh one. You learned it the other night, in front of a box of dates.
+A hala marra
+H: Ours…
+A hala marra
+H: Theirs.
+A rashid waayid
+H: And one more for the concert. Yes.
+A hala eeh
+N heeh
+A rashid heeh
+H: Nearly the same. Theirs has a little breath at the front. Ours…
+A hala eeh
+H: Theirs.
+A rashid heeh
+H: As before. You don't have to say them. You keep Riyadh in your mouth. Only let your ears travel.
+- 1.0
+H: Now, to work. And today's lesson, Saeed, is the one you were born for.
+H: Rashid is a generous man. He wants to give you lunch. Then he wants to show you the new offices. Then the train. Then dinner, with his brother, whom you must meet. It's all very kind. And you have a flight at eight.
+H: So you need three sentences. A busy man's sentences. The first one: I have.
+N indi
+A hala indi
+- 0.4
+A hala indi
+H: I have. And you've actually said it before, in your class, inside "I have an appointment".
+A hala indimawid
+H: You hear it at the front? It doesn't really mean "have". It means: at me. With me. An appointment is at me. Arabic doesn't own things. Things just come and stay with you for a while. I like that.
+A man indi
+Y 3.5 indi
+A hala indi
+H: Now put the meeting after it. I have a meeting.
+N indiijtimaa
+A hala indiijtimaa
+Y 5 indiijtimaa
+A man indiijtimaa
+- 0.8
+H: The second sentence. I don't have time. You know how to say "not" by now. It's the little sound at the start of "I don't know".
+N maindi
+A hala maindi
+- 0.4
+A hala maindi
+H: Not, at me, time. The last word is: time. I have no time.
+A hala maindi
+A man maindi
+Y 5.5 maindi
+A hala maindi
+H: Honestly. It's as if the language was built for you.
+- 0.8
+H: And the third. One word. Busy.
+N mashghool
+A hala mashghool
+- 0.4
+A hala mashghool
+H: Busy. It has that soft gargle in the middle, the one from "expensive". Don't be afraid of it.
+A man mashghool
+Y 4 mashghool
+A hala mashghool
+H: And the whole thing. I'm busy today. You know "I". You know "today".
+N anamashghool
+A hala anamashghool
+Y 6 anamashghool
+A man anamashghool
+- 1.0
+H: Ready. Rashid says: lunch? By the water?
+H: You'd love to. But: I have a meeting.
+Y 5 indiijtimaa
+A hala indiijtimaa
+H: He says: after the meeting, then. The train! One hour to Abu Dhabi!
+H: I don't have time.
+Y 5.5 maindi
+A hala maindi
+H: He says: dinner. My brother is waiting.
+H: Soften it. You know how to make anything soft in this part of the world. Put the little oath word in front. Really… I'm busy today.
+Y 7
+S hala s: والله انا مشغول اليوم | wallah, ana mashghool al-yoom | Honestly, I'm busy today | 说真的，我今天很忙
+S rashid: ماشي مشكلة. المرة الياية تعال البيت. | maashi mushkila. al-marra al-yaaya, ta'aal al-bait. | No problem. Next time, come to the house. | 没关系。下次，来家里。
+- 1.0
+H: No problem, he said, in the way they say it by the sea. Close enough to yours that you understood him. And then: next time, come to the house.
+H: That last word. I want you to keep it. Hold it carefully.
+N albait
+A hala albait
+- 0.5
+A hala albait
+H: The house. Home. In my part of the world, nobody says "let's have dinner". They say this. Come to the house. A restaurant is for business. A house is for people.
+A rashid albait
+Y 3.5 albait
+A hala albait
+- 1.0
+H: The airport again. Your third this week. Sit. Breathe. You have ten minutes before boarding, and I want to try something.
+H: The old man on the plane. Listen to him again. Don't work. Just let it go past you.
+S jaddi: حياك الله يا ولدي. القهوة عندنا يوم الخميس. بيتي بيتك. | hayyaak allah ya waladi. al-gahwa indina yoom al-khamees. baiti baitik. | You'll understand this by Thursday | 到星期四，你就能听懂这句话 | riddle
+- 1.1
+H: Something moved, didn't it.
+H: The welcome. The coffee. And then, in the middle… something that sounded like "I have". And at the very end, twice… something that sounded like "the house".
+H: You're nearly there. I can hardly believe it. Three days ago, it was noise.
+- 1.0
+H: Don't force it. Tomorrow.
+H: Quickly, a busy man's sentences, and then they'll call your row.
+H: I have a meeting.
+Y 5 indiijtimaa
+A hala indiijtimaa
+H: I don't have time.
+Y 5.5 maindi
+A hala maindi
+H: I'm busy today.
+Y 6 anamashghool
+A hala anamashghool
+H: The house.
+Y 3.5 albait
+A hala albait
+- 1.0
+H: We're going home, Saeed. To my city.
+H: And do you know what day it is tomorrow?
+- 1.1
+H: Stay with me for the take-off. You know how I am.

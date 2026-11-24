@@ -1,0 +1,145 @@
+#! ch03
+#title Coffee Before Anything
+#zh 先喝咖啡，再说别的
+#blurb A hotel lobby, a brass pot, a tiny cup. And the one small gesture that says "enough" without a word.
+#zhblurb 酒店大堂，一把铜壶，一只小杯。还有一个不用开口就表示“够了”的小动作。
+
+H: Good morning. You slept. A little. I can tell.
+H: And you already went for your run, didn't you. I knew you would. Around the block in the cold, while the city was still yellow and quiet.
+H: Now come and sit. The lobby. That low sofa by the window.
+- 0.8
+H: First, last night. Abu Fahad took your bag, and he said his favourite word. Consider it done.
+Y 3.5 abshir
+A hala abshir
+H: And you asked him whose beads these were. And he said: I don't know.
+Y 4 maadri
+A hala maadri
+H: Mm. He said it. I still don't believe him.
+- 0.9
+H: Now. See the man walking towards you? Long white robe, a brass pot in his left hand with a beak like a bird, and a little tower of cups in his right. No handles on the cups.
+H: This is how my country says hello. Not with a word. With coffee.
+H: He pours. Only a little, the cup isn't even half full. That's correct, by the way. In many houses, a full cup means: drink up and leave.
+H: And he holds it out to you, and he says:
+N tfaddal
+A man tfaddal
+- 0.5
+A hala tfaddal
+H: It means: here you are. Please. Go ahead. It's the word that goes with an open hand. When someone gives you something, when someone holds a door, when someone wants you to sit, to eat, to speak first.
+A hala tfaddal
+A woman tfaddal
+H: The start is quick, almost no vowel. Then it opens. Try it.
+Y 3.5 tfaddal
+A man tfaddal
+H: Take the cup with your right hand. Always the right. And thank him.
+Y 3.5 shukran
+A hala shukran
+- 0.8
+H: Drink. Go on.
+H: It's not what you call coffee, is it. It's golden. Light. That's cardamom you're tasting, and maybe one thread of saffron. You know the word. You've had it since your first class.
+Y 3.5 gahwa
+A hala gahwa
+H: With the g. Yes.
+H: My grandmother roasts hers in a pan, by hand, and she judges every visitor by how they hold this cup. I'm not joking. She has refused marriages over it.
+- 0.9
+H: Now he offers you the bowl. Brown, soft, shining. The thing that always comes with the coffee.
+N tamr
+A man tamr
+- 0.5
+A hala tamr
+H: Dates. One short word.
+A hala tamr
+A woman tamr
+Y 3 tamr
+A hala tamr
+H: Take one. They're not a dessert. They're the sugar for the coffee. Bite, then sip.
+H: The coffee is small and the dates are sweet, and now you're thirsty. You've known how to ask for this since your class. Could I have… water?
+Y 5 mumkinmooya
+A hala mumkinmooya
+A man tfaddal
+H: And there's your new word again, with a glass in its hand.
+- 0.6
+H: And when something tastes like this, you say:
+N hilu
+A hala hilu
+- 0.4
+A hala hilu
+H: Sweet. But also: lovely, nice, beautiful. A date is this. A day can be this. A plan can be this.
+A man hilu
+Y 3 hilu
+A hala hilu
+- 0.7
+H: Now, here's a problem. He will pour again. And again. He will never stop, because stopping would be rude. A good host does not let a cup stay empty.
+H: So how do you say: enough? You can say it with a word. Listen.
+N bass
+A hala bass
+- 0.4
+A hala bass
+H: Enough. It's the smallest word we have, and it does three jobs. It means enough. It means only. And it means but. You'll meet the other two later.
+A man bass
+Y 3 bass
+A hala bass
+H: But the real way, the old way, is not a word at all.
+H: When he reaches for your cup… hold it out, and shake it. A small shake, left and right, from the wrist. As if the cup had a little secret.
+H: He'll nod, and he'll take it. No words. A foreigner who shakes the cup… believe me, they will talk about you in the kitchen.
+H: And if you want to be extra polite, you put the two together. Enough, thank you.
+N bassshukran
+A hala bassshukran
+Y 4 bassshukran
+A woman bassshukran
+- 0.9
+H: He's pleased with you. And now he asks you something. Listen for the two drinks.
+S man: تبي شاهي ولا قهوة؟ | tabi shaahi walla gahwa? | Do you want tea or coffee? | 你要茶还是咖啡？
+H: You heard coffee at the end. And the other one?
+N shaay
+A hala shaay
+- 0.4
+A hala shaay
+H: Tea. You could have guessed. Half the world says some version of that, and the other half says it your way.
+H: Tea or coffee?
+N shaaywalla
+A hala shaaywalla
+H: That small word in the middle means: or. You've met it before. Today or tomorrow, remember? Say the whole question.
+Y 4.5 shaaywalla
+A hala shaaywalla
+H: And you already know how to say what you want. I want, and then the drink. Tell him you want coffee. One more cup. We're in no hurry.
+Y 5 abghagahwa
+A hala abghagahwa
+A man abshir
+H: Ha. Him too. I told you. Four hundred times.
+- 0.9
+H: Ah. Look who's at the door. Grey moustache.
+A fahad salaam
+Y 5 wsalaam
+A hala wsalaam
+A fahad keefalhaal
+Y 5 bkhair
+A hala bkhair
+H: Listen to you. One night in Riyadh.
+H: Offer him your seat. Open hand, one word.
+Y 3.5 tfaddal
+A hala tfaddal
+S fahad: الله يحفظك | allah yihfathik | God protect you | 愿真主保佑你
+H: That was a blessing. He likes you. Keep it somewhere, we'll come back to it.
+- 0.9
+H: Let's go around the table once before we leave it. I say it in English. You say it in your head, or with your lips. Then you'll hear it.
+H: Here you are.
+Y 3.5 tfaddal
+A hala tfaddal
+H: Dates.
+Y 3 tamr
+A hala tamr
+H: Lovely.
+Y 3 hilu
+A hala hilu
+H: Enough, thank you.
+Y 4 bassshukran
+A hala bassshukran
+H: Tea or coffee?
+Y 4.5 shaaywalla
+A hala shaaywalla
+- 0.8
+H: Good. Now, the old man's sentence. I want you to hear it again. Don't try to understand. Only notice if anything has changed.
+S jaddi: حياك الله يا ولدي. القهوة عندنا يوم الخميس. بيتي بيتك. | hayyaak allah ya waladi. al-gahwa indina yoom al-khamees. baiti baitik. | You'll understand this by Thursday | 到星期四，你就能听懂这句话 | riddle
+- 0.9
+H: Coffee. It was louder this time, wasn't it. Because now it's yours.
+H: Finish your cup. Shake it. And let's go and see this office of yours.

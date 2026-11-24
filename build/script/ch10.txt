@@ -1,0 +1,162 @@
+#! ch10
+#title Thursday
+#zh 星期四
+#blurb The sentence from the plane finally opens, word by word. And Abu Fahad admits what he has known all week.
+#zhblurb 飞机上的那句话，终于一个词一个词地解开了。Abu Fahad 也承认了他这一周一直知道的事。
+
+H: Good morning.
+H: You're in your own bed again. Well. Your hotel bed. The one with too many pillows.
+H: Do you know what day it is?
+- 1.0
+H: Downstairs. Grey moustache, by the door, right on time. Listen to what he says, and give him back something bigger.
+A fahad sabaahalkhair
+Y 4.5 sabaahannoor
+A hala sabaahannoor
+H: Light. Good. And he asks how you are, and you answer. I'm not even going to help.
+A fahad keefalhaal
+Y 5 bkhair
+A fahad hamdulillah
+- 0.8
+H: Now ask him what day it is. No… you can't, yet. So I'll ask him for you.
+S fahad: اليوم؟ اليوم الخميس. | al-yoom? al-yoom al-khamees. | Today? Today is Thursday. | 今天？今天星期四。
+H: There it is. All week, everyone has been saying those two words to you. The driver. The silversmith. Now you get them.
+N alkhamees
+A hala alkhamees
+- 0.5
+A hala alkhamees
+H: Thursday. Word for word: day of the fifth. Our week starts on Sunday, so Thursday is day five. The last day of work. The best evening of the week.
+H: From the end. The second word.
+S hala s: الخميس | al-khamees | the fifth — Thursday | 第五天（星期四）
+Y 3.5
+H: It begins with a scrape at the back of the mouth, like clearing your throat very politely. And the first word is simply: day.
+S hala s: يوم | yoom | day | 天
+Y 3
+H: Together. Thursday.
+A hala alkhamees
+Y 4.5 alkhamees
+A fahad alkhamees
+H: And: today is Thursday. You already own "today".
+N alyoomalkhamees
+A hala alyoomalkhamees
+Y 5.5 alyoomalkhamees
+A man alyoomalkhamees
+- 1.0
+H: Now. Sit down in the car. Don't let him drive yet.
+H: I promised you something on Sunday night. I said: you'll have it by Thursday. And I keep my promises. Mostly.
+H: The old man's sentence. I'm going to say it myself this time, slowly, one piece at a time. And you tell me what it means. You. Not me.
+- 0.9
+H: The first piece.
+S hala s: حياك الله يا ولدي | hayyaak allah, ya waladi | Welcome, my son | 欢迎你，我的孩子
+H: What did he say to you?
+Y 4
+H: Welcome. And then two small words you haven't had: my son. My boy. That's how an old man speaks to a younger one he likes.
+- 0.8
+H: The second piece. Listen very carefully to the middle of it.
+S hala s: القهوة عندنا | al-gahwa indina | The coffee is at our place | 咖啡在我们家
+H: The coffee… and then what?
+Y 4
+H: You know "at me". I have.
+A hala indi
+H: Now listen to this one.
+N indana
+A hala indana
+- 0.4
+A hala indana
+H: At us. With us. At our place. Only the ending changed. At me…
+A hala indi
+H: At us.
+A hala indana
+Y 3.5 indana
+A man indana
+H: So. The coffee, at us. The coffee is at our place.
+- 0.8
+H: The third piece. You learned it ten minutes ago.
+A hala alkhamees
+Y 4
+H: Thursday. The coffee is at our place, on Thursday.
+- 1.0
+H: Saeed. That's not a sentence. That's an invitation. He invited you. On the plane. Before he even knew your name properly.
+H: And the last piece. The one he said with his hand on his heart.
+N baytibaytak
+A hala baytibaytak
+- 0.5
+A hala baytibaytak
+H: You heard it in Dubai. The house. And here it is twice, with two small endings. The first ending means: my. The second means: your.
+H: My house… your house.
+A hala baytibaytak
+H: My house is your house. It's the oldest sentence we have. We said it in tents, before we had houses.
+A jaddi baytibaytak
+H: Say it. One day soon you'll say it to somebody at your own door.
+Y 5 baytibaytak
+A hala baytibaytak
+- 1.0
+H: Now, all of it. The old man himself. Listen. And this time, understand.
+S jaddi: حياك الله يا ولدي. القهوة عندنا يوم الخميس. بيتي بيتك. | hayyaak allah ya waladi. al-gahwa indina yoom al-khamees. baiti baitik. | Welcome, my son. Coffee is at ours on Thursday. My house is your house. | 欢迎你，我的孩子。星期四来我们家喝咖啡。我家就是你家。
+- 1.3
+H: Welcome, my son. The coffee is at our place on Thursday. My house is your house.
+H: Four days ago, that was noise.
+- 1.1
+H: But there's a small problem, isn't there. You're invited. Today. And you have no idea where.
+H: Although… I think somebody in this car does.
+H: Take out the beads. Hold them up where he can see them in the mirror. And ask him. Do you know…?
+N taarif
+A hala taarif
+- 0.4
+A hala taarif
+H: Do you know? It's a second verb for knowing. The one in "I don't know" is for facts. This one is for people and places. Do you know him?
+A man taarif
+Y 4 taarif
+A hala taarif
+H: Ask Abu Fahad.
+Y 4 taarif
+S fahad: ايه. اعرفه. صاحبي. من اربعين سنة. | eeh. a'rifah. saahbi. min arba'een sana. | Yes. I know him. My friend. For forty years. | 认识。我认识他。我的朋友，四十年了。
+- 1.1
+H: I knew it. I knew it. He's laughing so much that he has to hold the wheel with both hands.
+H: Yes, he says. I know him. My friend. For forty years.
+N sadeegi
+A hala sadeegi
+- 0.4
+A hala sadeegi
+H: My friend. You can hear the same small "my" at the end of it. My house. My friend. My name.
+A fahad sadeegi
+Y 4 sadeegi
+A hala sadeegi
+- 0.9
+H: Ask him why he didn't tell you. You have the word for why.
+Y 3.5 leesh
+A hala leesh
+S fahad: هو قال لي: لا تقول. خله يتعلم. | huu gaal lee: laa tgool. khallah yit'allam. | He told me: don't tell him. Let him learn. | 他跟我说：别告诉他，让他自己学。
+- 1.1
+H: Oh.
+H: He says… the old man told him: don't say anything. Let him learn.
+- 1.1
+H: All right. Yes. I should tell you something too.
+H: I knew those beads the moment I saw them on that seat. I've known them my whole life. I know the sound they make.
+H: I didn't tell you, because… well. He's not the only one who wanted you to learn.
+- 1.1
+H: Are you angry? Don't be angry. Look how much you can say.
+H: Today is Thursday.
+Y 5.5 alyoomalkhamees
+A hala alyoomalkhamees
+H: At our place.
+Y 3.5 indana
+A hala indana
+H: Do you know…?
+Y 4 taarif
+A hala taarif
+H: My friend.
+Y 4 sadeegi
+A hala sadeegi
+H: My house is your house.
+Y 5 baytibaytak
+A hala baytibaytak
+- 1.0
+H: Abu Fahad says he'll come for you at five. Before the sun goes down. He says it's a little far.
+H: Remember what "a little far" means when he says it.
+H: Bring a jacket. And the wooden box.
+S fahad: الليلة ان شاء الله | al-laila, inshallah | Tonight, God willing | 今晚，但愿
+H: Tonight, he says. God willing.
+H: For once, Saeed, I think that means yes.
+H: Now tell him to drive. One word. You've had it since week one.
+Y 3 yalla
+A fahad yalla

@@ -1,0 +1,148 @@
+#! ch02
+#title Abu Fahad Never Answers
+#zh 从不正面回答的司机
+#blurb A night drive into the city with a driver who answers every question with a promise.
+#zhblurb 夜里进城的路上，司机对每个问题的回答，都是一句“包在我身上”。
+
+H: So. You're through. Passport, bag, doors.
+H: And the air. Feel that? Riyadh in winter, at night. Cool and dry, with a little dust in it. People never believe me, but we wear jackets here in December.
+H: The beads are in your pocket. I can hear them when you walk.
+- 0.8
+H: Before we find the driver, tell me. On the plane, the old man welcomed you. Two words.
+Y 4.5 hayyak
+A hala hayyak
+H: And you told him where you're from.
+Y 5 minasseen
+A hala minasseen
+H: Good. They stayed. I thought they would.
+- 0.8
+H: There he is. By the pillar. Grey moustache, white robe, holding a small card with your name on it. Spelled wrong. Don't mention it.
+H: That's Abu Fahad. The name means: father of Fahad. It's how we call a man with respect, by the name of his first son.
+S fahad: السلام عليكم يا سعيد | as-salaamu alaykum ya Saeed | Peace be upon you, Saeed | 你好啊，Saeed
+H: You know what to do.
+Y 5 wsalaam
+A hala wsalaam
+- 0.6
+H: And now he asks the question every Saudi asks before anything else. Before business, before the bag, before anything.
+N keefalhaal
+A fahad keefalhaal
+- 0.5
+A hala keefalhaal
+H: How are you? Word for word: how is the condition?
+A hala keefalhaal
+H: And nobody, in the history of this country, has ever answered that question with a problem. The answer is always the same. Fine, thank God.
+N bkhair
+A hala bkhair
+- 0.4
+H: You know the second half already.
+A hala hamdulillah
+H: Thank God. So you only need the first small piece.
+S hala s: بخير | bi-khair | fine — in goodness | 挺好
+Y 2.5
+H: And all of it.
+A hala bkhair
+Y 5 bkhair
+A woman bkhair
+H: Now it's real. He asks, you answer.
+A fahad keefalhaal
+Y 5 bkhair
+A hala bkhair
+H: And the polite thing is to send the question back. Ask him. How are you?
+Y 4.5 keefalhaal
+A hala keefalhaal
+S fahad: الحمد لله بخير | alhamdulillah, bi-khair | Thank God, fine | 感谢真主，挺好
+H: You see? Always fine. His car could be on fire.
+- 0.8
+H: He takes your bag. You say you can carry it. And he says his favourite word. Listen… you're going to hear it about four hundred times this week.
+N abshir
+A fahad abshir
+- 0.5
+A hala abshir
+H: It means: consider it done. But it's warmer than that. It's closer to: good news is coming, relax. You ask for something, a Saudi says this, and your problem is now his problem.
+A hala abshir
+A fahad abshir
+H: Try it. You'll use it too, one day.
+Y 3.5 abshir
+A hala abshir
+- 0.8
+H: The car smells of incense and cardamom. He drives as if the road belongs to his family. Maybe it does.
+H: You want to know how far the hotel is. You have the word for where. Remember?
+Y 3.5 ween
+A hala ween
+H: And now, the hotel.
+N alfundug
+A hala alfundug
+- 0.4
+A hala alfundug
+H: The hotel. Listen to the end of it. That last sound is a g. In the books it's written another way, but in Riyadh we say g. The same sound that starts your coffee.
+A hala gahwa
+H: You hear it? So. Where, the hotel?
+N weenalfundug
+A hala weenalfundug
+A man weenalfundug
+H: Ask Abu Fahad.
+Y 5 weenalfundug
+A hala weenalfundug
+S fahad: قريب ان شاء الله | gareeb, inshallah | Close, God willing | 很近，但愿
+H: Close, God willing. Which is not a number of minutes. I told you. No straight answers.
+- 0.9
+H: All right. The beads. Take them out. Show him.
+H: You know how to ask what something is.
+Y 4.5 weshhatha
+A hala weshhatha
+H: What is this? He looks. He looks for a long time, for a man who is driving.
+S fahad: هذي سبحة | hathi sibha | These are prayer beads | 这是念珠
+H: Yes. Thank you, Abu Fahad. Prayer beads. We know.
+H: But whose? He turns the little silver tag in his fingers. And then he says three small sounds that you are going to need every single day.
+N maadri
+A fahad maadri
+- 0.5
+A hala maadri
+H: I don't know. The first sound means: not. Then: I know. Not, I know.
+A hala maadri
+A woman maadri
+H: It's a very useful thing to be able to say in a foreign country. Say it.
+Y 4 maadri
+A hala maadri
+- 0.7
+H: But here's the thing, Saeed. I was watching his eyes in the mirror.
+H: I think he does know.
+- 1.0
+H: He gives the beads back. And he says:
+S fahad: يوم الخميس ان شاء الله | yoom al-khamees, inshallah | …, God willing | ……，但愿 | riddle
+H: You don't know those first words yet. But you've heard them once before tonight. On the plane. Inside the old man's sentence.
+H: Interesting.
+- 1.0
+H: The hotel. Glass doors, cold marble, and a very large bowl of dates that I want you to remember for tomorrow.
+H: Abu Fahad puts your bag down. Thank him. You know how.
+Y 3.5 shukran
+A hala shukran
+A fahad afwan
+H: He says he'll be here in the morning. Tell him: tomorrow, God willing.
+Y 5 bukrainsh
+A hala bukrainsh
+A fahad abshir
+H: Of course he does.
+- 0.9
+H: Before you sleep. One time through, slowly. No pressure. If one is gone, let it go. It will come back tomorrow.
+H: How are you?
+Y 4.5 keefalhaal
+A hala keefalhaal
+H: Fine, thank God.
+Y 5 bkhair
+A hala bkhair
+H: Consider it done.
+Y 3.5 abshir
+A hala abshir
+H: Where is the hotel?
+Y 5 weenalfundug
+A hala weenalfundug
+H: I don't know.
+Y 4 maadri
+A hala maadri
+- 0.8
+H: That's the day. A plane, an old man, and a driver who knows more than he says.
+H: Do you know what I used to do, Saeed? For six years I read the night programme on the radio. Eleven until one. Only me, a microphone, and the people who couldn't sleep.
+H: So I'm good at this part. The part where you close your eyes.
+H: Tomorrow, coffee. Real coffee. My grandmother has opinions about it, and soon so will you.
+H: Sleep well.

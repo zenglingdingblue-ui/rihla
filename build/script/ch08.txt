@@ -1,0 +1,164 @@
+#! ch08
+#title The Same Words, a Different Music
+#zh 同样的词，不同的调
+#blurb One day in Amman. They understand everything you say, and they smile, because you sound like Riyadh.
+#zhblurb 安曼一日。你说的他们全都懂，而且会笑，因为你一开口就是利雅得味儿。
+
+H: You're in the air again. And I'm quiet, I know.
+H: It's the take-off. I told you. I'm fine once the wing stops making that noise.
+- 1.0
+H: There. Better. Talk to me… no. I talk to you. That's the arrangement.
+H: Last night. The gold light, the wooden box. The man said a price, and Lama said: very expensive.
+Y 4.5 marraghaali
+A hala marraghaali
+H: And you counted three cups of tea. One, two, three. All of them, in a row. Go.
+Y 7
+A hala waahid
+A hala ithneen
+A hala thalaatha
+H: Good. You can count. It's a start. Next week, four.
+- 0.9
+H: Now look out of the window. That pale city, spilling over the hills. Stone houses, all the same colour, like sugar cubes. That's Amman. It's colder than Riyadh, it's older than almost anywhere, and I love it.
+H: I spent a summer here when I was nineteen. I came home using their words instead of ours. My grandfather pretended he couldn't understand me. For a week. He would look at my mother and say: what is this girl saying? Is it French?
+- 0.9
+H: Because here's the thing, Saeed. It's the same language. They will understand every word you've learned. But some of the small words, the everyday ones, are different. The music is different.
+H: Here's your host. That's Omar. Big coat, bigger smile, car keys already in his hand.
+S omar: اهلين اهلين! كيفك؟ شو اخبارك؟ | ahlain, ahlain! keefak? shoo akhbaarak? | Welcome, welcome! How are you? What's your news? | 欢迎欢迎！你好吗？最近怎么样？
+H: You understood the feeling, if not the words. He asked how you are. Twice, in two ways. So answer him the way Abu Fahad taught you. Fine, thank God.
+Y 5 bkhair
+A hala bkhair
+S omar: شو؟ انت سعودي؟ | shoo? inta saudi? | What? Are you Saudi? | 什么？你是沙特人？
+H: Ha. He's laughing. He asked: are you a Saudi? Because you answered him exactly like one. That's the second time this week. Faisal said it at lunch, with rice in his mouth.
+H: So let's give you the perfect answer. I'm half Saudi.
+N nuss
+A hala nuss
+- 0.4
+A hala nuss
+H: That's: half. One short word, with a strong hiss at the end.
+A man nuss
+Y 3 nuss
+A hala nuss
+N nusssaudi
+A hala nusssaudi
+- 0.4
+A hala nusssaudi
+H: I, half, Saudi. And I've heard that you say this about yourself anyway. So now you can say it in the right language.
+A man nusssaudi
+Y 5 nusssaudi
+A hala nusssaudi
+H: Tell Omar.
+Y 5 nusssaudi
+A man nusssaudi
+S omar: والله؟ احلى نص! | wallah? ahla nuss! | Really? The best half! | 真的？那是最好的一半！
+H: The best half, he says. He's a diplomat, this one.
+- 1.0
+H: In the car, he talks. And you're going to hear three small words again and again. I'm not asking you to say them. Only to know them when they go past. Think of it as a little concert. Riyadh first, then Amman.
+H: What.
+A hala wesh
+N shoo
+A omar shoo
+H: Hear it? Ours… and theirs.
+A hala wesh
+A omar shoo
+- 0.7
+H: Now.
+A hala alheen
+N hallaa
+A omar hallaa
+H: Completely different. And be careful, because their "now" sounds a lot like our "hi". If Omar says it and looks at his watch, he isn't greeting you. He means: we're late.
+- 0.7
+H: I want.
+A hala abgha
+N biddi
+A omar biddi
+H: Ours… theirs.
+A hala abgha
+A omar biddi
+H: That's all. Three words. You keep yours. They'll understand you perfectly, and they'll smile, because you sound like Riyadh. It's a good thing to sound like.
+- 1.0
+H: The office. A whole floor of people with headsets, and the sound of forty friendly phone calls happening at once. Somebody is explaining something to a mother, very patiently, for what is clearly the third time.
+H: I know you. You want to say something to them. Something better than hello.
+H: I have exactly the thing. It's what we say to anyone who is working. The man fixing the road. The woman at the desk. The waiter, the driver, the team that has been on the phone since eight.
+N yateek
+A hala yateek
+- 0.5
+A hala yateek
+H: It means: may God give you strength. May He give you health. We don't really say "good job" in Arabic. We say this. It's a small prayer for a tired person.
+H: It's long. So, from the end. The last word. Health.
+S hala s: العافية | al-'aafya | health, strength | 安康
+Y 3
+H: And the first word. May He give you.
+S hala s: يعطيك | ya'teek | may He give you | 愿祂赐你
+Y 3
+H: All of it.
+A hala yateek
+Y 5.5 yateek
+A man yateek
+H: And they say it here just as much as we do. More, maybe. Listen to Omar.
+A omar yateek
+H: The same. You see? Some things don't change at the border.
+H: When someone says it to you, you send the health straight back.
+N allahyaafeek
+A hala allahyaafeek
+- 0.4
+A hala allahyaafeek
+H: May God give you health too. You can hear the same word inside it, a little changed.
+A woman allahyaafeek
+Y 5 allahyaafeek
+A hala allahyaafeek
+H: Now walk through that room, and say it to them. Out loud, in your head. To all forty.
+Y 5.5 yateek
+A woman allahyaafeek
+A man allahyaafeek
+H: Look at their faces. That's worth more than a speech. I've heard that you trust evidence more than opinions. Well. Here's your evidence. Forty smiles.
+- 1.0
+H: Evening. Omar is walking you down a narrow lane in the old town. Cold stone, yellow lamps, and a queue of people standing outside in their coats, eating from small paper plates.
+H: It's a sweet. Hot white cheese, a crust the colour of a sunset, sugar syrup, green pistachio on top. This little shop has been making it since my grandfather was a young man. You eat it standing up, in the cold, with a plastic fork. There is no other way.
+H: Taste it. And tell Omar. Really delicious.
+Y 5 wallahlatheeth
+A hala wallahlatheeth
+S omar: صحتين! | sahtain! | To your health — enjoy! | 祝你吃好！
+- 0.9
+H: You're yawning. I saw. It's been three days, two flights, and a lot of rice. There's a word for how you feel.
+N taabaan
+A hala taabaan
+- 0.4
+A hala taabaan
+H: Tired. That small squeeze in the throat again, right after the first sound. A soft one is fine.
+A man taabaan
+Y 3.5 taabaan
+A hala taabaan
+H: And a whole sentence. You have every piece of it. I. Tired. A little. Remember "a little"? You said it twice, to slow a meeting down.
+N anataabaan
+A hala anataabaan
+- 0.4
+A hala anataabaan
+H: I'm a little tired.
+A man anataabaan
+Y 5.5 anataabaan
+A hala anataabaan
+H: It's a good sentence. It's honest, and it gets you home early. Omar says: of course, of course.
+S omar: يلا، هلأ بنروح | yalla, halla' binrooh | Come on, we'll go now | 走吧，我们现在就走
+H: And there it was. Did you catch it? Their "now". He looked at his keys when he said it.
+- 1.0
+H: In the car, once, before you sleep.
+H: Half.
+Y 3 nuss
+A hala nuss
+H: I'm half Saudi.
+Y 5 nusssaudi
+A hala nusssaudi
+H: God give you strength.
+Y 5.5 yateek
+A hala yateek
+H: And the answer.
+Y 5 allahyaafeek
+A hala allahyaafeek
+H: I'm a little tired.
+Y 5.5 anataabaan
+A hala anataabaan
+- 1.0
+H: The beads are in your coat pocket. I checked.
+H: You know, my grandfather has never left Riyadh for longer than two weeks. He says: why would I go anywhere? Everyone I love comes to me on Thursdays.
+- 1.1
+H: I've said too much. Go to sleep. Tomorrow, the sea.

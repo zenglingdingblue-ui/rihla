@@ -1,0 +1,148 @@
+#! ch01
+#title The Man in the Next Seat
+#zh 邻座的老人
+#blurb A night flight into Riyadh, a string of amber beads, and one sentence you can't understand. Yet.
+#zhblurb 夜航利雅得，一串琥珀念珠，还有一句你现在听不懂的话。
+
+H: Okay… you're settled? Good.
+H: Headphones in. Seat belt on. And somewhere under your feet, the lights of Riyadh.
+H: I'm Hala. I'll be the voice in your ear for this trip.
+H: And I'll tell you a small secret, Saeed. I don't like landing. I never have. So I talk. You're doing me a favour, really.
+- 0.8
+H: You don't have to do anything tonight. No notes. No list. I know you like a list. There's no list.
+H: When I ask you something, say it under your breath. Or only move your lips. Nobody in row fourteen needs to know.
+- 0.9
+H: Now. Look to your left.
+H: There's an old man in the next seat. White beard, a red and white headscarf, and in his right hand, a string of beads. Amber ones. He's been turning them, one by one, all the way from take-off.
+H: Those beads have a name. Listen.
+N sibha
+A hala sibha
+- 0.5
+A hala sibha
+H: Prayer beads. You'll see them in every pocket in this city. Some men pray with them. Most men just think with them.
+- 0.7
+H: The wheels touch the ground. And the old man turns to you, and he says the first thing people say in my country.
+A jaddi salaam
+H: You know this one. Peace be upon you. And you know what comes back. Say it to him. Take your time.
+Y 5 wsalaam
+A hala wsalaam
+H: If that's what you said… yes. That's exactly it.
+- 0.6
+H: He smiles. He likes you already. And he asks you something.
+S jaddi: وش اسمك؟ | wesh ismik? | What's your name? | 你叫什么名字？
+H: There was a word you know in there. The very first one.
+A hala wesh
+H: What. So, what… something. He's asking: what is your name?
+H: Here is your answer. My name is Saeed.
+N ismi
+A hala ismi
+- 0.4
+A hala ismi
+H: Two words. The first one means: my name. And then, you.
+A man ismi
+H: Now you. He's waiting, and he's in no hurry.
+Y 4.5 ismi
+A hala ismi
+- 0.6
+H: And then the old man says a thing that I love. Two words. Listen.
+N hayyak
+A jaddi hayyak
+- 0.5
+A hala hayyak
+H: It means: welcome. But what it really says is: may God greet you. We say it at the door, on the phone, to a stranger on a plane. My grandmother says it forty times a day.
+H: Let's take it from the end. Only the last word.
+S hala s: الله | allah | God | 真主
+Y 2.5
+H: And the first part.
+S hala s: حياك | hayyaak | may He greet you | 问候你
+Y 2.5
+H: Together.
+A hala hayyak
+Y 4 hayyak
+A jaddi hayyak
+H: Mm. Keep that one close. You'll hear it all week.
+- 0.8
+H: He's curious now. Where does this foreigner come from?
+S jaddi: انت من وين؟ | int min ween? | Where are you from? | 你是哪里人？
+H: You caught one word again. I saw your face.
+A hala ween
+H: Where. You, from where? Where are you from?
+H: And you say: I'm from China.
+N minasseen
+A hala minasseen
+- 0.4
+A hala minasseen
+H: Listen for the last word. That's China. Short, and bright.
+A woman minasseen
+H: Your turn. I'm from China.
+Y 5 minasseen
+A hala minasseen
+H: And look at him. His whole face opens.
+S jaddi: ما شاء الله | maa shaa' allah | How wonderful — as God has willed | 真好啊（真主的旨意）
+H: You'll hear that a lot. It's what we say when something pleases us. You don't need it yet. Just enjoy it.
+- 0.8
+H: Quickly, before the doors open. What did he say when he welcomed you? Two words.
+Y 4.5 hayyak
+A hala hayyak
+H: And how do you tell him your name?
+Y 4.5 ismi
+A hala ismi
+H: There. You see? Still there.
+- 0.8
+H: Now the plane stops. Everybody stands up too early, the way everybody does, everywhere.
+H: The old man takes his small bag. He puts his hand on his heart. And he says something long. Listen… you won't understand it. That's all right. Just listen.
+S jaddi: حياك الله يا ولدي. القهوة عندنا يوم الخميس. بيتي بيتك. | hayyaak allah ya waladi. al-gahwa indina yoom al-khamees. baiti baitik. | You'll understand this by Thursday | 到星期四，你就能听懂这句话 | riddle
+- 0.9
+H: You caught the beginning. Welcome.
+H: And maybe one word in the middle.
+A hala gahwa
+H: Coffee. Something about coffee.
+H: The rest… I heard it. I understood it. And I'm not going to tell you.
+H: Don't look at me like that. If I tell you now, you'll stop listening. You'll have it by Thursday. I promise.
+- 0.8
+H: He's leaving. There's a word for this moment.
+N maassalaama
+A hala maassalaama
+- 0.4
+A hala maassalaama
+H: Goodbye. Word for word, it says: with safety. Go with safety.
+A jaddi maassalaama
+H: Say it to him before he's gone.
+Y 4.5 maassalaama
+A hala maassalaama
+- 0.7
+H: And he's gone. Down the aisle, quite fast for a man his age.
+- 0.7
+H: Saeed. Look at his seat.
+- 0.9
+H: The beads.
+- 0.7
+H: Amber. Thirty-three of them, still warm from his hand. And a tiny silver tag, with one word on it that you can't read.
+H: I can read it.
+- 1.1
+H: Hm. No. Not tonight.
+H: Put them in your pocket. Carefully. They're old. And somebody loves them.
+- 0.9
+H: So. Now you have a string of beads that isn't yours. A sentence you didn't understand. And five days in my city.
+H: Before we leave this plane, let me hear it all once. Only once, and gently.
+H: Someone says hello to you.
+A jaddi salaam
+Y 5 wsalaam
+A hala wsalaam
+H: You welcome a guest.
+Y 4 hayyak
+A hala hayyak
+H: You tell him your name.
+Y 4.5 ismi
+A hala ismi
+H: And where you're from.
+Y 5 minasseen
+A hala minasseen
+H: And you say goodbye.
+Y 4.5 maassalaama
+A hala maassalaama
+- 0.7
+H: That's enough for one landing.
+H: There's a driver waiting outside. His name is Abu Fahad. He has never, in his life, given anyone a straight answer.
+H: Ask him about the beads. Let's see what happens.
+H: I'll be right here.

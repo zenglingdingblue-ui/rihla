@@ -1,0 +1,12 @@
+{
+ "hala_ar": "designed voice (Breeze TTS 2) carried into Arabic by Habibi-TTS",
+ "jaddi": "6k_v_SBA3_2915_4-seg_6_427-11_510",
+ "man": "6k_v_SBA3_2637_1-seg_2_310-9_150",
+ "faisal": "6k_v_SBA3_2758_0-seg_493_420-499_680",
+ "silver": "6k_v_SBA3_2782_1-seg_364_640-372_330",
+ "lama": "6k_v_SBA_1635_1-seg_23_775-29_490",
+ "woman": "6k_v_SBA3_2743_1-seg_429_800-437_250",
+ "fahad": "Habibi benchmark Najdi.wav (SADA 6k_SBA_22_2-seg_410_975-416_518)",
+ "omar": "synthetic clip (Edge ar-JO-TaimNeural) used only as a timbre prompt",
+ "rashid": "Habibi benchmark UAE.wav (13_segment_108)"
+}

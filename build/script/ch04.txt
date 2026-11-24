@@ -1,0 +1,187 @@
+#! ch04
+#title The Room Where Everyone Talks Fast
+#zh 语速飞快的会议室
+#blurb Your first meeting. Three small phrases that slow a whole room down, and make it like you.
+#zhblurb 第一场会。三句小短语，让整间会议室慢下来，也让大家喜欢上你。
+
+H: Morning traffic. Abu Fahad is humming. You're in the back seat with your phone, pretending to read your emails.
+H: I know that face. That's the face before a meeting.
+H: Let me tell you about my first job. I was twenty-three, and I sat in rooms like the one you're going to, and I turned Arabic into English for men in suits. And the very first thing I learned was this. The person who says "I didn't understand" is never the weakest person in the room. Usually he's the only honest one.
+H: So today I'm giving you three small phrases. They slow a room down. And they make a room like you.
+- 0.8
+H: First, wake up your mouth. This morning the man with the brass pot held out a cup, with one word. Here you are.
+Y 3.5 tfaddal
+A hala tfaddal
+H: And you stopped the coffee. Enough, thank you.
+Y 4 bassshukran
+A hala bassshukran
+H: Good. Now we're awake.
+- 0.8
+H: Here's the building. Glass, forty floors, and that winter light that makes everything in Riyadh look as if it was built yesterday. A lot of it was.
+H: There's a word for where you're going.
+N almaktab
+A hala almaktab
+- 0.4
+A hala almaktab
+H: The office.
+A fahad almaktab
+Y 3.5 almaktab
+A hala almaktab
+H: You could even ask: where's the office? You have both pieces. Try.
+Y 5
+S hala s: وين المكتب؟ | ween al-maktab? | Where is the office? | 办公室在哪？
+- 0.6
+H: The lift opens. And behind the desk there's a young woman with a headset and very quick eyes. This is Lama. She runs this floor. Nothing happens here without her.
+N sabaahalkhair
+A lama sabaahalkhair
+- 0.5
+A hala sabaahalkhair
+H: Good morning. Word for word: morning of goodness.
+A hala sabaahalkhair
+H: Say it to her. Morning of goodness.
+Y 4.5 sabaahalkhair
+A hala sabaahalkhair
+H: And here is the beautiful part. You don't answer with the same words. You answer with something better. She gives you a morning of goodness. You give her back a morning of light.
+N sabaahannoor
+A hala sabaahannoor
+- 0.4
+A hala sabaahannoor
+H: Morning of light. We do that a lot in Arabic. Someone gives you something nice, and you return it a little bigger.
+A lama sabaahannoor
+Y 4.5 sabaahannoor
+A hala sabaahannoor
+H: So. Tomorrow, when Abu Fahad says good morning…
+A fahad sabaahalkhair
+Y 4.5 sabaahannoor
+A hala sabaahannoor
+H: Yes. Light.
+H: While you're standing there, ask her when the meeting is. You've had this whole question since your class.
+Y 5.5 mataijtimaa
+A hala mataijtimaa
+S lama: الاجتماع بعد ساعة | al-ijtimaa' ba'd saa'a | The meeting is in an hour | 会议一小时后开始
+H: Don't worry about her answer yet. Here comes somebody who's going to say it again. Faster.
+- 0.8
+H: And here comes Faisal. Tall, thin, two phones, walking and talking at once. He's your colleague here, and you'll like him. Everybody does. But I must warn you. Faisal speaks Arabic the way Abu Fahad drives.
+S faisal: هلا والله سعيد! حياك الله. الاجتماع بعد ساعة ان شاء الله. تبي قهوة؟ | hala wallah Saeed! hayyaak allah. al-ijtimaa' ba'd saa'a, inshallah. tabi gahwa? | Hey, Saeed! Welcome. The meeting is in an hour, God willing. Want coffee? | 嗨 Saeed！欢迎欢迎。会议一小时后开，但愿。要咖啡吗？
+H: Breathe. You understood more of that than you think. Let's take it apart.
+H: He welcomed you. You know that one now.
+A hala hayyak
+H: Then something about the meeting.
+A hala ijtimaa
+H: And when? Listen.
+S hala s: بعد ساعة | ba'd saa'a | after an hour — in one hour | 一小时后
+H: After, an hour. In one hour. You had both of those words in class. Say it. After an hour.
+Y 4
+S hala s: بعد ساعة | ba'd saa'a | after an hour — in one hour | 一小时后
+H: And he finished with coffee. Naturally.
+- 0.9
+H: Now. One hour later. The meeting room.
+H: A long table. Eight people. Small bottles of water, a plate of dates, of course. And everybody talking at the same time. That's not rudeness, by the way. That's how you know they're interested.
+H: Faisal turns to you, and he says something fast. Very fast.
+S faisal: وش رايك يا سعيد؟ نبدا الحين ولا ننتظر شوي؟ | wesh raayik ya Saeed? nabda al-heen walla nantathir shway? | What do you think, Saeed? Shall we start now, or wait a little? | 你觉得呢 Saeed？现在开始，还是再等一下？
+H: And the whole table looks at you.
+- 1.0
+H: This is the moment. You could nod. Most people nod. Please don't nod.
+H: Instead, you say the most useful sentence in any language. I didn't understand.
+N mafhimt
+A hala mafhimt
+- 0.4
+A hala mafhimt
+H: You know how it begins. It's the same "not" that starts "I don't know".
+A hala maadri
+H: Not, I know. And now: not, I understood.
+A hala mafhimt
+A man mafhimt
+H: Say it. And don't say it like an apology. Say it like a fact.
+Y 4.5 mafhimt
+A hala mafhimt
+- 0.7
+H: Then you ask for it again. One more time.
+N marrathaanya
+A hala marrathaanya
+- 0.4
+A hala marrathaanya
+H: One more time. Literally: a second time.
+A woman marrathaanya
+Y 4.5 marrathaanya
+A hala marrathaanya
+H: And if you want them to really slow down, there's a phrase that everybody loves. Even small children say it. Slowly, slowly.
+N shwayshway
+A hala shwayshway
+- 0.4
+A hala shwayshway
+H: It's one little word, said twice. On its own it means: a little. Twice, it means: gently. Slowly. Easy.
+A fahad shwayshway
+Y 4 shwayshway
+A hala shwayshway
+- 0.8
+H: Now join two of them, with your magic word at the end. I didn't understand. One more time, please.
+N mafhimtmarra
+A hala mafhimtmarra
+H: Take your time. Piece by piece is fine.
+Y 7 mafhimtmarra
+A hala mafhimtmarra
+- 0.6
+H: Go on. Say it to the table.
+Y 7 mafhimtmarra
+A man mafhimtmarra
+H: And look what happens.
+H: Faisal laughs. Not at you. He puts down both phones, which I have never seen him do, and he says it again. Like a human being this time.
+S faisal s: نبدا الحين ولا بعد شوي؟ | nabda al-heen… walla ba'd shway? | Do we start now… or in a little while? | 现在开始……还是等一会儿？
+H: Now you can hear it. In the middle there's a word you've had for weeks.
+A hala alheen
+H: Now. Then: or. Then: after a little. Start now, or in a little while?
+H: You're the guest. They're waiting for you. So answer him with one word you already own. Now.
+Y 3.5 alheen
+A hala alheen
+S faisal: تمام! يلا. | tamaam! yalla. | Perfect! Let's go. | 好！开始吧。
+H: And just like that, you started your first meeting in Arabic. With one word.
+- 1.0
+H: The rest of the hour goes by in English, mostly. But every time it gets too fast, notice something. You're not lost any more. You have a brake.
+H: Use the brake once more, for me. Slowly, slowly.
+Y 4 shwayshway
+A hala shwayshway
+H: And at the end, Faisal asks the room if everything is clear. And the room answers with two words from your class. Clear. Correct.
+A man waadih
+A woman sahh
+H: Say them. Clear.
+Y 3 waadih
+A hala waadih
+H: Correct.
+Y 3 sahh
+A hala sahh
+H: And when Faisal asks if anyone has a problem with the plan, give him the best small sentence in business. No problem.
+Y 5 mafeemushkila
+A hala mafeemushkila
+- 0.9
+H: One last thing, before lunch. The beads.
+H: You show them to Lama on your way out. She turns over the little silver tag, and she reads the word out loud.
+S lama s: هلا | hala | "Hala" | “هلا”
+- 1.0
+H: Yes. All right. That's what it says.
+H: You know that word. You've known it since your first week. It means: hi.
+A hala hala n
+H: It's also a name. A girl's name. Mine, as it happens.
+- 0.9
+H: It's a very common name, Saeed. Let's not make a thing of it.
+H: And Lama doesn't know whose beads they are, either. Listen to her. You learned this one in the car last night.
+A lama maadri
+H: I don't know. Exactly.
+- 0.9
+H: Quickly, the three brakes, and then we eat.
+H: I didn't understand.
+Y 4.5 mafhimt
+A hala mafhimt
+H: One more time.
+Y 4.5 marrathaanya
+A hala marrathaanya
+H: Slowly, slowly.
+Y 4 shwayshway
+A hala shwayshway
+H: And good morning, with its answer.
+Y 4.5 sabaahalkhair
+A hala sabaahalkhair
+Y 4.5 sabaahannoor
+A hala sabaahannoor
+- 0.8
+H: Faisal says he knows a place for lunch. He says it's close. In this city, that word means nothing. Come on.

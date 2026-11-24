@@ -1,0 +1,148 @@
+#! ch12
+#title My House Is Your House
+#zh 我家就是你家
+#blurb A fire in the desert. This time you do the talking. And the beads finally go home.
+#zhblurb 沙漠里的一堆火。这一次由你来开口。念珠，也终于回家了。
+
+H: I'm here. Right behind your shoulder. Go on.
+- 1.0
+H: Greet them.
+Y 5 salaam
+A man wsalaam
+A fahad wsalaam
+S jaddi: حياك الله يا ولدي! حياك! | hayyaak allah ya waladi! hayyaak! | Welcome, my son! Welcome! | 欢迎你，我的孩子！欢迎！
+H: Answer him.
+Y 5.5 allahyhayyeek
+A man allahyhayyeek
+A jaddi keefalhaal
+Y 5 bkhair
+A man bkhair
+S jaddi: سعيد، من الصين. | Saeed… min as-seen. | Saeed… from China. | Saeed……从中国来的。
+H: He remembered. Your name, and where you're from. From one conversation, on one plane.
+- 0.9
+H: Now. Your pocket. It's time.
+H: You need one new sentence tonight. Only one. These are your beads.
+N hathisibhatak
+A hala hathisibhatak
+- 0.5
+A hala hathisibhatak
+H: You know every piece of it. This. Beads. And at the very end, the small sound that means: your. The same one that ends "my house is your house".
+A man hathisibhatak
+H: Hold them out. Both hands. Say it to him.
+Y 5.5 hathisibhatak
+A man hathisibhatak
+- 1.1
+H: He's not surprised. Saeed, he's not surprised at all. He's laughing.
+S jaddi: ادري! خليتها عندك. عشان تجي. | adri! khallait-ha indik. ashaan tiji. | I know! I left them with you. So that you would come. | 我知道！是我故意留在你那儿的，这样你才会来。
+- 1.1
+H: I know, he says. I left them with you. So that you would come.
+H: He does this. He has always done this. He leaves his beads with people he likes. Because a man who has something to return will always come to the door. He did it to a judge once. He did it to the man who fixes his car.
+- 1.0
+H: Give him the box.
+Y 6.5
+A man tfaddal
+A man hadiyya
+S jaddi: مشكور يا ولدي! ما قصرت. | mashkoor ya waladi! maa gassart. | Thank you, my son! You've done more than enough. | 多谢了，我的孩子！你太客气了。
+H: He used the warm one. The one you learned an hour ago. And then he said: you did not fall short. It's what we say when a guest has been generous.
+- 1.0
+H: Sit. By the fire. They've put the best cushion behind you.
+H: Here comes the boy with the pot. He's about nine, and he's very serious.
+A man tfaddal
+H: Right hand. Thank him the warm way.
+Y 4 mashkoor
+A man mashkoor
+H: The old man is watching how you hold the cup.
+- 1.2
+H: He nodded. Did you see? He nodded.
+H: The boy is coming back. One more… and now, show them. Don't say anything. Only the wrist.
+- 1.4
+S jaddi: ما شاء الله! | maa shaa' allah! | Wonderful! | 真不错！
+H: They're all laughing now. The foreigner shook the cup. I told you they would talk about you in the kitchen. There's no kitchen out here. They'll talk about you in the whole desert.
+- 1.0
+H: There's something you say when you've been received like this. It's one word, it's a little formal, and it's exactly right. Honoured to meet you.
+N tsharrafna
+A hala tsharrafna
+- 0.5
+A hala tsharrafna
+H: We are honoured. That's what it says. We, not I. In Arabic, when you're moved, you become plural.
+A man tsharrafna
+Y 4.5 tsharrafna
+A hala tsharrafna
+H: Say it to him.
+Y 4.5 tsharrafna
+S jaddi: الشرف لنا يا سعيد | ash-sharaf lina, ya Saeed | The honour is ours, Saeed | 该说荣幸的是我们，Saeed
+- 1.1
+H: And now he's turning the beads in his hand again. That sound. I've fallen asleep to that sound more times than I can count.
+H: He's holding the little silver tag up to the fire, so the other men can see it. And he's telling them a story. Saeed… oh, no.
+S jaddi: هذي السبحة عليها اسم بنت ولدي. هلا. | hathi as-sibha alaiha ism bint waladi. hala. | These beads carry the name of my son's daughter. Hala. | 这串念珠上，刻着我孙女的名字。Hala。
+- 1.3
+H: He says… these beads carry the name of his son's daughter.
+- 1.1
+H: Hala.
+- 1.3
+H: Yes. All right. You've known since the silver shop, haven't you. You did the arithmetic. I told you not to.
+H: That's my grandfather, Saeed. Those are his beads. That's my name, in his hand, every day, for thirty years.
+- 1.1
+H: And he's still talking. Oh, he's enjoying this.
+S jaddi: هي قالت لي: بيجي واحد يتعلم عربي. قلت: كيف اعرفه؟ قالت: شفايفه تتحرك! | hii gaalat lee: b-yiji waahid yit'allam arabi. gilt: keef a'rifah? gaalat: shifaayfah titharrak! | She told me: a man is coming who is learning Arabic. I said: how will I know him? She said: his lips will be moving! | 她跟我说：会来一个正在学阿语的人。我问：我怎么认得出他？她说：他的嘴唇会一直在动！
+- 1.1
+H: He says: she told me a man was coming, who was learning our language. And I asked her: how will I know which one? And she said…
+- 0.9
+H: She said: his lips will be moving.
+- 1.3
+H: Row fourteen. I told you nobody needed to know. I lied. One person needed to know.
+H: I asked him to sit beside you. I'm sorry. No. I'm not sorry. Look where you are.
+- 1.3
+H: The fire is getting low. Abu Fahad is looking at his watch, which he never does. You have a flight in the morning. Another one.
+H: So. The goodbyes. There are two tonight, and they're the most beautiful ones we have.
+H: You know the everyday one. With safety.
+A hala maassalaama
+H: This is the one for people you care about. In God's keeping.
+N fiamaanillah
+A hala fiamaanillah
+- 0.5
+A hala fiamaanillah
+H: Go in the safety of God. We say it to family. To friends. To anyone who is about to travel.
+A man fiamaanillah
+Y 5 fiamaanillah
+A hala fiamaanillah
+H: Say it to the old man. Hand on your heart. He did that for you, on the plane.
+Y 5 fiamaanillah
+N allahyihfathak
+A jaddi allahyihfathak
+H: You've heard that before. Abu Fahad said it to you on Monday morning, when you gave him your seat. I told you to keep it somewhere. God protect you.
+A hala allahyihfathak
+Y 5 allahyihfathak
+A man allahyihfathak
+- 1.0
+H: And then he says one more thing. And Saeed, I want you to listen to this one very carefully. Because he chose it. He chooses everything.
+N rihlasaeeda
+S jaddi: رحلة سعيدة يا سعيد | rihla sa'eeda, ya Saeed | A happy journey, Saeed | 旅途愉快，Saeed
+- 1.1
+A hala rihlasaeeda
+H: It's what we say to someone who is leaving on a trip. A happy journey. It's a little old-fashioned. The kind of thing they print on a ticket. That's not why he said it.
+H: But listen to the second word. And then think of your own name.
+A hala rihlasaeeda
+H: Do you hear it? Your name means: happy. It always did. He's wishing you a happy journey. And at the same time he's saying: this is Saeed's journey.
+Y 5 rihlasaeeda
+A hala rihlasaeeda
+- 1.1
+H: He's walking you to the car. Slowly. He has his hand on your arm. And at the door, he says it again. And you understand every word now.
+S jaddi: القهوة عندنا كل خميس. بيتي بيتك. | al-gahwa indina kull khamees. baiti baitik. | Coffee is at ours every Thursday. My house is your house. | 每个星期四，都来我们家喝咖啡。我家就是你家。
+- 1.3
+H: Every Thursday, he said. Not this Thursday. Every Thursday.
+H: Answer him with his own words. My house is your house. One day he may come to yours.
+Y 5 baytibaytak
+A man baytibaytak
+- 1.3
+H: The car. The dark. Abu Fahad humming. The fire getting smaller in the back window.
+H: You did that. All of it. I said almost nothing.
+H: Four days ago you sat down in a plane next to a stranger, and you couldn't say your own name in his language. Tonight you returned a man's beads, you drank his coffee correctly, and you made a whole desert laugh.
+H: I'm not going to say I'm proud of you. You don't like that kind of thing. I'll only say… the evidence is good.
+- 1.1
+H: I'll be on your next flight. You know I will. I still don't like landing.
+H: And when you come back to my city, you know where the coffee is. And you know what day.
+- 1.1
+A hala rihlasaeeda
+- 0.7
+S hala s: في امان الله يا سعيد | fi amaan illah, ya Saeed | In God's keeping, Saeed | 愿真主保佑你，Saeed

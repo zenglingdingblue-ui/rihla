@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Rihla">
+<meta name="theme-color" content="#15110d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<title>Rihla Saeeda · رحلة سعيدة</title>
+</head>
+<body>
+<div id="app">
+
+  <!-- ============ HOME ============ -->
+  <section class="view on" id="v-home">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="chip" id="offchip">检查离线状态…</span>
+        <button class="chip ghost" id="themeBtn" aria-label="切换主题">☀︎</button>
+      </div>
+      <h1 class="ar-title" lang="ar" dir="rtl">رحلة سعيدة</h1>
+      <p class="hero-sub">Rihla Saeeda · 旅途愉快</p>
+      <p class="hero-line">戴上耳机。Hala 会在你耳边，用一个故事带你说沙特阿语。</p>
+      <div class="beads" id="beads" aria-hidden="true"></div>
+      <button class="cta" id="resumeBtn"><span class="cta-ic">▶</span><span><b id="resumeT">开始听</b><small id="resumeS">第 1 章 · The Man in the Next Seat</small></span></button>
+    </header>
+    <div class="dl-card" id="dlCard">
+      <div><b id="dlTitle">下载到手机，飞机上也能听</b><small id="dlSub"></small></div>
+      <button class="btn" id="dlBtn">全部下载</button>
+      <div class="dl-bar"><i id="dlFill"></i></div>
+    </div>
+    <div class="section-h"><h2>十二章</h2><span id="totalDur"></span></div>
+    <ol class="chapters" id="chapters"></ol>
+  </section>
+
+  <!-- ============ WORDS ============ -->
+  <section class="view" id="v-words">
+    <header class="plain-h"><h1>词卡</h1><p>故事里教过的每个词和短语。点一下，Hala 先慢读，利雅得人再读一遍。</p></header>
+    <div class="loop-card">
+      <div><b>只听词，不听故事</b><small>英文意思 → Hala 慢读 → 当地人读 → 留给你 → 再听一遍</small></div>
+      <button class="btn" id="loopAllBtn">全部循环</button>
+    </div>
+    <div id="wordsList"></div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="view" id="v-about">
+    <header class="plain-h"><h1>关于</h1></header>
+    <div class="card hala">
+      <div class="avatar" aria-hidden="true"></div>
+      <div><b>Hala · هلا</b>
+      <p>利雅得人。做过六年深夜电台，十一点到一点那一档。害怕飞机起降，所以一上飞机就说话。她的名字在沙特话里，就是“嗨”。</p></div>
+    </div>
+    <div class="card"><b>怎么用</b>
+      <ol class="how">
+        <li>有网时点首页的“全部下载”，等它显示“已离线可用”。</li>
+        <li>iPhone：Safari 分享 → 添加到主屏幕。以后从桌面图标打开，飞行模式也能听。</li>
+        <li>点播放就行。锁屏后继续播，一章结束自动接下一章。</li>
+        <li>Hala 让你说的时候，小声说，或者只动嘴唇。</li>
+      </ol>
+    </div>
+    <div class="card"><b>这一版的课堂规矩</b>
+      <p>沿用你课上的规矩：一个词配一个很短的短语；只教男性说法；街上怎么说就教怎么说；讲解只用英语。安曼和迪拜的说法只听不练。</p>
+    </div>
+    <div class="card"><b>声音从哪来</b>
+      <p>全部是本地合成的声音，不是真人录音。Hala 的嗓音是按文字描述设计出来的（Breeze TTS 2）。阿语用沙特方言专用模型 Habibi-TTS 合成，配角音色参考了公开的沙特语音数据集 SADA。仅供个人学习，不作商业用途。详见仓库 README。</p>
+    </div>
+    <div class="card"><b>存储</b>
+      <p id="storeInfo">—</p>
+      <button class="btn ghost" id="clearBtn">清除已下载的音频</button>
+      <button class="btn ghost" id="resetBtn" style="margin-left:6px">重置听课进度</button>
+    </div>
+    <p class="ver" id="ver"></p>
+  </section>
+
+  <!-- ============ PLAYER ============ -->
+  <section class="player" id="player" aria-hidden="true">
+    <div class="p-top">
+      <button class="icon-btn" id="pClose" aria-label="收起">⌄</button>
+      <div class="p-title"><small id="pKicker">第 1 章</small><b id="pTitle"></b></div>
+      <button class="icon-btn" id="pList" aria-label="文字稿">≡</button>
+    </div>
+    <div class="stage" id="stage">
+      <div class="who" id="who"></div>
+      <div class="line-ar" id="lineAr" lang="ar" dir="rtl"></div>
+      <div class="line-tl" id="lineTl"></div>
+      <div class="line-zh" id="lineZh"></div>
+      <div class="line-en" id="lineEn"></div>
+      <div class="turn" id="turn"><div class="ring"><i></i></div><b>轮到你</b><small>小声说，或者只动嘴唇</small></div>
+    </div>
+    <div class="p-bottom">
+      <div class="scrub"><input type="range" id="seek" min="0" max="1000" value="0" aria-label="进度"><div class="times"><span id="tCur">0:00</span><span id="tDur">0:00</span></div></div>
+      <div class="ctrl">
+        <button class="icon-btn big" id="prevCue" aria-label="上一句">⏮</button>
+        <button class="play" id="playBtn" aria-label="播放">▶</button>
+        <button class="icon-btn big" id="nextCue" aria-label="下一句">⏭</button>
+      </div>
+      <div class="opts">
+        <button class="opt" id="rateBtn">语速 1.0×</button>
+        <button class="opt on" id="autoBtn">连播 开</button>
+        <button class="opt" id="sleepBtn">定时 关</button>
+        <button class="opt" id="repBtn">重听这句</button>
+      </div>
+    </div>
+    <div class="sheet" id="sheet"><div class="sheet-h"><b>文字稿</b><button class="icon-btn" id="sheetClose">✕</button></div><div class="sheet-body" id="sheetBody"></div></div>
+  </section>
+
+  <!-- mini player -->
+  <button class="mini" id="mini"><span class="mini-ic" id="miniIc">▶</span><span class="mini-t"><b id="miniT"></b><small id="miniS"></small></span><span class="mini-bar"><i id="miniFill"></i></span></button>
+
+  <nav class="tabs">
+    <button data-v="home" class="on"><span>🎧</span>故事</button>
+    <button data-v="words"><span>📿</span>词卡</button>
+    <button data-v="about"><span>🌙</span>关于</button>
+  </nav>
+</div>
+<audio id="au" preload="metadata" playsinline></audio>
+<div class="toast" id="toast"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

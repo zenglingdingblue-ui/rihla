@@ -1,0 +1,9 @@
+build/.cache/
+build/__pycache__/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+build/voices/*.wav
+!build/voices/hala_anchor.wav
+!build/voices/hala_ar.wav

@@ -1,0 +1,173 @@
+#! ch07
+#title Big Time
+#zh 利雅得之夜
+#blurb Riyadh Season at night: three numbers, one price that is much too high, and a gift you don't know the reason for yet.
+#zhblurb 夜里的利雅得季：三个数字，一个贵得离谱的价钱，还有一份你还不知道为什么要买的礼物。
+
+H: Night. And the whole city has come out to play.
+H: This is what I wanted you to see. Every winter, Riyadh throws itself a party that lasts for months. This year they called it "Big Time", and they are not being modest. Lights as far as you can see. Music from six directions. Families, teenagers, grandmothers in wheelchairs eating ice cream at eleven at night.
+H: When I was on the radio, people used to call me from their cars on these roads. They never wanted to go home. I understood them.
+- 0.8
+H: Faisal is here, and Lama, and they're already arguing about football. He's for the blue team. She's for the yellow one. His team is top of the league this season, and he will remind you every eleven minutes.
+H: While they fight… this afternoon. You found the way for both of us. Straight ahead.
+Y 3.5 seeda
+A hala seeda
+H: Right.
+Y 3.5 yameen
+A hala yameen
+H: And the word that is not "after". Far.
+Y 3.5 baeed
+A hala baeed
+H: Good. The long one.
+- 0.9
+H: It's cold enough tonight that everyone is holding a paper cup. Milky tea, with cardamom, very sweet. There's a little kiosk, there, with the queue. You're buying. Three of them.
+H: So you need to count. Only to three. I promise, only to three.
+N waahid
+A hala waahid
+- 0.4
+A hala waahid
+H: One.
+A man waahid
+Y 3 waahid
+A hala waahid
+N ithneen
+A hala ithneen
+- 0.4
+A hala ithneen
+H: Two. The tongue comes between the teeth for a moment, like in the English word "thin".
+A man ithneen
+Y 3.5 ithneen
+A hala ithneen
+N thalaatha
+A hala thalaatha
+- 0.4
+A hala thalaatha
+H: Three. That same soft sound, twice. It's a long word for a small number.
+A man thalaatha
+Y 4 thalaatha
+A hala thalaatha
+H: One, two, three. Listen to them in a row.
+A hala waahid
+A hala ithneen
+A hala thalaatha
+H: Now you. One.
+Y 3 waahid
+H: Two.
+Y 3.5 ithneen
+H: Three.
+Y 4 thalaatha
+A man waahid
+A man ithneen
+A man thalaatha
+- 0.9
+H: You're at the front of the queue. The man looks up, and he asks you one word.
+A man kam
+H: How many? You know that one from your class.
+A hala kam
+H: To order, we simply say the number, and then the thing. Three, tea. And your magic word at the end. Go on. Three teas, please.
+Y 6.5
+S hala s: ثلاثة شاهي لو سمحت | thalaatha shaahi, law samaht | Three teas, please | 麻烦来三杯茶
+A man abshir
+H: Of course he does.
+H: And how much is it? You've known how to ask that for weeks. How much is this?
+Y 4.5 bikam
+A hala bikam
+S man: الواحد بثلاثة ريال | al-waahid bi-thalaatha riyaal | Three riyals each | 一杯三里亚尔
+H: You heard two of your numbers in there. One… and three. And after the three, the name of the money.
+N riyaal
+A hala riyaal
+- 0.4
+A hala riyaal
+H: The riyal. One cup costs three. So he said: the one, for three riyals.
+A man riyaal
+Y 3.5 riyaal
+A hala riyaal
+H: Three riyals. Say that.
+Y 5
+S hala s: ثلاثة ريال | thalaatha riyaal | three riyals | 三里亚尔
+H: Pay the man. Hand a cup to Lama, hand a cup to Faisal. Open hand. One word.
+Y 3.5 tfaddal
+A hala tfaddal
+A lama shukran
+S faisal: مشكور يا سعيد | mashkoor ya Saeed | Thank you, Saeed — the warm way | 多谢了，Saeed
+H: Did you hear what Faisal said? That wasn't the thank you from your class. That was the other one. The warm one. I'm still saving it for Thursday. Pretend you didn't hear.
+- 1.0
+H: Now, the gift. I asked you to bring money. Don't ask me questions. Just walk.
+H: There. That stall with the gold light. Dates. But not dates in a bowl. Dates in boxes like jewellery. Dates with almonds inside, dates in chocolate, dates with the year of the harvest on the label, like wine.
+H: In my country, you never arrive at someone's house with empty hands. And nobody has ever been unhappy to get dates.
+H: That box. The wooden one. Ask him.
+Y 4.5 bikam
+A hala bikam
+S man: هذا؟ ميتين ريال | hatha? meetain riyaal | This one? Two hundred riyals | 这个？两百里亚尔
+H: Two hundred riyals. Don't worry about that number, you'll meet it another day. Look at Lama's face instead. That's all the translation you need.
+S lama: لا! مرة غالي! | laa! marra ghaali! | No! That's very expensive! | 不行！太贵了！
+H: Two new words, and you're going to love both of them. The second one first. Expensive.
+N ghaali
+A hala ghaali
+- 0.4
+A hala ghaali
+H: Expensive. It begins in the throat, a soft gargle, like the French r. A gentle one is enough.
+A man ghaali
+Y 3.5 ghaali
+A hala ghaali
+H: And here's something lovely. The same word also means: dear. Precious. You can say it about a price, and you can say it about a person. My grandfather calls me this. He doesn't mean I cost too much. I think.
+- 0.8
+H: And the first word. The little one in front. It's the Saudi way to say: very.
+N marra
+A hala marra
+- 0.4
+A hala marra
+H: Very. You've heard it today already, and you didn't notice. The old man in the silver shop said the beads were very old. And it was hiding in your meeting, inside "one more time". It's the same little word. Put it in front of something, in Riyadh, and it means: very. Really. So much.
+A lama marra
+Y 3 marra
+A hala marra
+H: Together. Very expensive.
+N marraghaali
+A hala marraghaali
+Y 4.5 marraghaali
+A lama marraghaali
+H: Say it to the man. And shake your head a little. Sadly. As if it hurts you.
+Y 4.5 marraghaali
+A hala marraghaali
+- 0.9
+H: I have to confess something. I can't do this. I'm thirty years old, and I have never won a price in my life. I pay what they say, and my sister shouts at me in the car.
+H: But Lama can. Watch her. She's not even looking at him. She's looking at another stall.
+S man: طيب طيب. مية وخمسين. عشانك. | tayyib, tayyib. miyya wa khamseen. ashaanik. | All right, all right. One fifty. For you. | 好吧好吧，一百五。给你这个价。
+H: One hundred and fifty. For you, he says. It's always "for you".
+A lama tamaam
+H: And that's that. A wooden box of the best dates in the kingdom, under your arm.
+H: Now the nice version. The box is beautiful, the night is beautiful. Take your new little word, and one from this morning's coffee. Very lovely.
+N marrahilu
+Y 5
+A hala marrahilu
+A lama marrahilu
+- 1.0
+H: Faisal wants to show you everything. There are whole new corners of the world in here this year, he says, and he walks you past all of them. You'll sleep well tonight.
+H: When your feet hurt, you have the word. Your class gave it to you in the first week. Done. That's it.
+Y 3.5 khalaas
+A hala khalaas
+H: And the one that goes with it. Let's go.
+Y 3 yalla
+A faisal yalla
+- 0.7
+H: But first, count the cups for me once more. One.
+Y 3 waahid
+A hala waahid
+H: Two.
+Y 3.5 ithneen
+A hala ithneen
+H: Three.
+Y 4 thalaatha
+A hala thalaatha
+H: The money here.
+Y 3.5 riyaal
+A hala riyaal
+H: Very expensive.
+Y 4.5 marraghaali
+A hala marraghaali
+H: Very lovely.
+Y 4.5 marrahilu
+A hala marrahilu
+- 1.0
+H: It's late. And tomorrow, Saeed, you leave my city for a day. An early flight. A town on seven hills, where they speak my language with a different music.
+H: Take the beads with you. Don't leave them in the hotel. I'd worry.

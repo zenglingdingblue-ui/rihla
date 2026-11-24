@@ -1,0 +1,159 @@
+#! ch06
+#title After, or Far
+#zh 是“之后”，还是“很远”
+#blurb Alone in the old city with four direction words, two that sound like twins, and a silversmith who remembers.
+#zhblurb 一个人走进老城：四个方向词，两个听起来像双胞胎的词，还有一位记性很好的老银匠。
+
+H: You're alone. How does that feel?
+H: No Faisal. No Abu Fahad. Only you, a train with no driver, and me. And I should tell you now, before it matters. I have no sense of direction. None. I find my way around this city by coffee shops.
+- 0.8
+H: It was Faisal's idea. You showed him the beads after lunch, and he said: silver? Ask the old men in the old market. They know every piece of silver in Riyadh. Take the metro, he said. The blue line.
+H: So here you are. Four riyals. You touched your card on the gate, and that was all. Six lines now, and the stations look like something that landed from space. When I was a girl, all of this was just… cars.
+- 0.8
+H: Two things from lunch, while we ride. The food was good. Really delicious.
+Y 5 wallahlatheeth
+A hala wallahlatheeth
+H: And you tried to pay. It's on me.
+Y 4.5 alahsaabi
+A hala alahsaabi
+H: You tried. That's what counts.
+- 0.9
+H: This is your stop. Up the stairs, and… oh. Look at that.
+H: Mud walls the colour of biscuits. An old fort with round towers. Small shops selling incense and swords and carpets. And nobody in a hurry. This is the Riyadh my grandfather grew up in.
+H: Now. Where is the market? You have the word for where. And here is: the market.
+S hala s: السوق | as-soog | the market | 市场
+H: You hear the g at the end? Riyadh again. So stop that man, the one with the newspaper. Excuse me. Where's the market?
+Y 6
+S hala s: لو سمحت، وين السوق؟ | law samaht, ween as-soog? | Excuse me, where is the market? | 劳驾，市场在哪？
+S man: السوق؟ مو بعيد. | as-soog? moo ba'eed. | The market? Not far. | 市场？不远。
+H: Careful. There's a trap here, and I want you to hear it.
+N baeed
+A hala baeed
+- 0.4
+A hala baeed
+H: That means: far. He said: not far.
+H: But you know another word, from your class, that sounds almost like its twin. After.
+A hala baad
+H: After.
+A hala baeed
+H: Far. One is short. The other one stretches in the middle, the way a long road does. After… far.
+A hala baad
+A hala baeed
+H: Say the long one. Far.
+Y 3.5 baeed
+A man baeed
+H: And the opposite, you've heard already. It's Abu Fahad's favourite lie.
+N gareeb
+A fahad gareeb
+A hala gareeb
+H: Near. Close. Everything in this city is that, if you ask a driver.
+Y 3.5 gareeb
+A hala gareeb
+- 0.9
+H: So it's not far. Good. But which way? He points with his newspaper, and he gives you his directions. Listen.
+S man: سيدا، بعدين يمين. | seeda… ba'dain yameen. | Straight… then right. | 直走……然后右转。
+H: First: straight ahead.
+N seeda
+A hala seeda
+- 0.4
+A hala seeda
+H: Straight on. Keep going. Don't turn.
+A man seeda
+Y 3.5 seeda
+A hala seeda
+H: Then: right.
+N yameen
+A hala yameen
+- 0.4
+A hala yameen
+H: Right. The right hand, the right side. The hand you took the coffee with this morning.
+A man yameen
+Y 3.5 yameen
+A hala yameen
+H: And the one he didn't say. Left.
+N yasaar
+A hala yasaar
+- 0.4
+A hala yasaar
+H: Left. They start the same way, these two. Listen to how they end. Right…
+A hala yameen
+H: Left.
+A hala yasaar
+Y 3.5 yasaar
+A woman yasaar
+- 0.8
+H: So. Straight, then right. Let's walk. Past the carpets. Past the man selling very small cups of very strong tea. Straight…
+A hala seeda
+H: And now we turn… left.
+- 0.9
+H: No. Sorry. Right. He said right. I told you. I'm useless at this.
+H: You say it. So that one of us knows.
+Y 3.5 yameen
+A hala yameen
+- 0.9
+H: And… there. Under that wooden roof. A shop the size of a cupboard. An old man with thick glasses, bent over a lamp, and silver everywhere. Rings. Daggers. Coffee pots. Hundreds of little tags.
+H: There's a word for the place where you're standing.
+N hina
+A hala hina
+- 0.4
+A hala hina
+H: Here. You'll need it in every taxi for the rest of your life. Here, please.
+N hinalaw
+A hala hinalaw
+Y 4.5 hinalaw
+A man hinalaw
+- 0.8
+H: Go in. Greet him properly.
+Y 5 salaam
+A silver wsalaam
+H: Put the beads on the counter. You know the question.
+Y 4.5 weshhatha
+A hala weshhatha
+H: He picks them up. He doesn't look at the amber at all. He goes straight to the little silver tag. He holds it under the lamp. And then he's quiet for a while.
+S silver: السبحة قديمة. مرة قديمة. بس الفضة، انا سويتها. | as-sibha gadeema. marra gadeema. bass al-fidda… ana sawwait-ha. | The beads are old. Very old. But the silver… I made it. | 念珠很老，非常老。不过这块银牌……是我做的。
+- 0.9
+H: Did you hear that? I'll give it to you slowly. The beads are old. Very old. But the silver… he made it. Himself. In this shop.
+H: And you caught one of your own words in the middle of it, didn't you. The small one. This morning it meant: enough. Now it's doing its second job.
+A hala bass
+H: But.
+- 0.8
+H: Ask him when. You have that word.
+Y 3.5 mata
+A hala mata
+S silver: قبل ثلاثين سنة. جا واحد مستانس مرة. ولده جته بنت. | gabl thalaatheen sana. jaa waahid mistaanis marra. wildah jatah bint. | Thirty years ago. A man came in, very happy. His son had just had a baby girl. | 三十年前，来了一个特别高兴的人。他儿子刚得了个女儿。
+- 1.0
+H: Thirty years ago. A man came in, very happy. He had just become a grandfather. A girl. And he wanted her name on his beads, so that it would be in his hand all day.
+H: The old man remembers him, because the customer was so happy that he paid twice.
+- 1.1
+H: Thirty years.
+- 0.9
+H: Saeed. I know you. You're doing arithmetic. Stop it.
+- 0.9
+H: Ask him who the man was. Ask him where he lives. Go on… no. You don't have those words yet. And look. He's already shaking his head, and smiling, and giving the beads back with both hands.
+S silver: يوم الخميس ان شاء الله | yoom al-khamees, inshallah | …, God willing | ……，但愿 | riddle
+H: Of course. Of course he says that.
+- 1.0
+H: Let's walk back. And this time, you guide me. I say it in English, and you tell me the way.
+H: Straight ahead.
+Y 3.5 seeda
+A hala seeda
+H: Right.
+Y 3.5 yameen
+A hala yameen
+H: Left.
+Y 3.5 yasaar
+A hala yasaar
+H: Far.
+Y 3.5 baeed
+A hala baeed
+H: Near.
+Y 3.5 gareeb
+A hala gareeb
+H: Here, please.
+Y 4.5 hinalaw
+A hala hinalaw
+- 0.9
+H: You got us home. I'd still be standing by the carpets.
+H: Tonight, Faisal and Lama want to take you out. There are lights, and noise, and half of Riyadh will be there.
+H: And Saeed. Bring money. You're going to need a gift for Thursday.
+H: Don't ask me why.

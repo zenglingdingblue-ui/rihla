@@ -1,0 +1,155 @@
+#! ch11
+#title The Road Out of the City
+#zh 出城的路
+#blurb Sunset, a cold desert, and a rehearsal in the back seat. Everything you'll need when you walk in.
+#zhblurb 日落，变冷的沙漠，后座上的一次彩排。走进去时要用到的话，全在这里。
+
+H: Five o'clock. The light has gone gold, the way it does here for exactly twenty minutes a day.
+H: Jacket? Good. The wooden box? Good. The beads? I know, I know. I'll stop asking.
+- 0.8
+H: Abu Fahad is taking the north road. Watch the city let go of you. First the towers, then the malls, then the petrol stations, and then… nothing. Sand, the colour of the inside of a peach. And if you look to the right, now… camels. Real ones. Not for tourists. They're only going home, like everybody else.
+H: I know this road with my eyes closed. I used to fall asleep on it every Thursday, in the back of my father's car, with my face against the window.
+- 0.9
+H: You're nervous. That's the same face as before the meeting.
+H: So let's do what you would do. Let's prepare. By the time we arrive, you'll have everything you need to walk in there. I promise.
+H: First, this morning. Two things you learned in this very car. Do you know…?
+Y 4 taarif
+A hala taarif
+H: And the oldest sentence we have. My house is your house.
+Y 5 baytibaytak
+A hala baytibaytak
+- 1.0
+H: Now. The sun is touching the sand, and Abu Fahad is closing his window. Listen to what he says.
+N baarid
+A fahad baarid
+- 0.5
+A hala baarid
+H: Cold. The desert doesn't keep its heat. The moment the sun goes, it's a different country.
+A hala baarid
+Y 3.5 baarid
+A man baarid
+H: And you know how to make it bigger. The little Riyadh word in front. Very cold.
+Y 5
+S hala s: مرة برد | marra bard | very cold | 非常冷
+S fahad: ايه والله. الليلة مرة برد. | eeh wallah. al-laila marra bard. | Yes, really. Tonight it's very cold. | 是啊，真的。今晚特别冷。
+H: He agrees with you. And he put a word in front. You heard it this morning too, at the very end.
+N allaila
+A hala allaila
+- 0.4
+A hala allaila
+H: Tonight. It's a soft word. It should be. It's built from the word for night.
+A man allaila
+Y 3.5 allaila
+A hala allaila
+- 0.9
+H: He's looking at you in the mirror again. And he asks you one word. It's a question about your heart.
+N mabsoot
+A fahad mabsoot
+- 0.5
+A hala mabsoot
+H: Happy. Pleased. Content. You've heard it before. The silversmith used it, about a man who had just become a grandfather.
+A hala mabsoot
+Y 3.5 mabsoot
+A man mabsoot
+H: And: I'm happy. One small word in front, as always.
+N anamabsoot
+A hala anamabsoot
+Y 4.5 anamabsoot
+A man anamabsoot
+H: Are you? I think you are. Tell him.
+Y 4.5 anamabsoot
+A fahad hamdulillah
+- 1.0
+H: Now. The rehearsal. Sit up a little.
+H: When you walk in, there will be men sitting around a fire, on carpets, with cushions behind their backs. They'll all stand up. Every one of them. Don't be alarmed. That's for you.
+H: You greet the room. You don't need me for that.
+Y 5 salaam
+A man wsalaam
+H: Then the host will welcome you. And here is something I should have given you on the first night. When someone says this to you…
+A jaddi hayyak
+H: …you don't only smile. There's an answer. May God greet you, too.
+N allahyhayyeek
+A hala allahyhayyeek
+- 0.5
+A hala allahyhayyeek
+H: You can hear the welcome turned around inside it. He greets you with God. You send the greeting back.
+A man allahyhayyeek
+H: It's a mouthful. Slowly.
+Y 5.5 allahyhayyeek
+A hala allahyhayyeek
+H: Once more. He welcomes you…
+A jaddi hayyak
+Y 5.5 allahyhayyeek
+A hala allahyhayyeek
+- 0.9
+H: Then, the box. You hold it out, with both hands. You say: here you are. And then: this is a gift.
+N hadiyya
+A hala hadiyya
+- 0.5
+A hala hadiyya
+H: This is a gift. The second word is: gift. The first word you nearly know. It's the "this" from "what is this", with a small change at the end. Because in Arabic, a gift is a she. Don't ask. So is the sun.
+A man hadiyya
+Y 4.5 hadiyya
+A hala hadiyya
+H: Both together. Here you are. This is a gift.
+Y 6.5
+A hala tfaddal
+A hala hadiyya
+- 0.9
+H: And now. The word I've been saving since Monday.
+H: You know one thank you. Everybody knows that one. Tourists know it. It's correct, and it's a little cool.
+A hala shukran
+H: This is the one we use when we mean it. When somebody has done something for us.
+N mashkoor
+A hala mashkoor
+- 0.5
+A hala mashkoor
+H: It doesn't say "I thank you". It says: you are thanked. You are a person who deserves thanks. It puts the other one in the middle, not you.
+A faisal mashkoor
+H: You heard Faisal say it to you, over a paper cup of tea. Now it's yours.
+Y 4 mashkoor
+A hala mashkoor
+- 1.0
+H: Then somebody will bring coffee. A boy, probably. The youngest one always pours. I did it when I was nine. I once poured a whole cup into the lap of a judge. My grandfather laughed for a year.
+H: You know what to do with the cup. And you know how to stop it. Enough, thank you.
+Y 4 bassshukran
+A hala bassshukran
+H: And when it's good. Really delicious.
+Y 5 wallahlatheeth
+A hala wallahlatheeth
+- 1.0
+H: That's all. That's the whole evening. Let's run it once, from the door. This time I won't say a word of Arabic. You'll hear a man's voice after yours, so you know you had it.
+H: You walk in. You greet the room.
+Y 5 salaam
+A man salaam
+H: He welcomes you. You answer.
+Y 5.5 allahyhayyeek
+A man allahyhayyeek
+H: He asks how you are.
+Y 5 bkhair
+A man bkhair
+H: You give him the box.
+Y 6.5
+A man tfaddal
+A man hadiyya
+H: A boy brings you a cup of coffee. Thank him, the warm way.
+Y 4 mashkoor
+A man mashkoor
+H: He pours again. And again. You've had enough.
+Y 4 bassshukran
+A man bassshukran
+H: And somebody asks if you're happy.
+Y 4.5 anamabsoot
+A man anamabsoot
+- 1.0
+H: There. You're ready. You were ready before, but now you know it.
+- 0.9
+H: Look. Ahead, on the left. Do you see it?
+H: A fire. Small, orange, a long way from anything. And lamps, hanging from a line. And cars parked in the sand, like horses.
+H: Abu Fahad turns off the road. No more road now. Only sand under the tyres, and the smell of wood smoke coming in through the window.
+- 1.1
+H: Saeed. I'm going to be quiet in there.
+H: It's your evening. They're your words now. I'll be right behind your shoulder, and I'll only speak if you need me.
+- 1.0
+H: The car stops. The men by the fire are standing up.
+H: And one of them, the oldest one, the one in the middle… he's already walking towards you. With his hand on his heart.

@@ -1,0 +1,165 @@
+#! ch05
+#title The Fight for the Bill
+#zh 抢着买单
+#blurb Lunch with Faisal: one enormous plate, a few words about food, and a battle you are not allowed to win.
+#zhblurb 和 Faisal 吃午饭：一大盘饭，几个关于吃的词，还有一场你不被允许赢的“战斗”。
+
+H: Faisal said the restaurant was close. That was twenty minutes ago.
+H: I'm only saying.
+H: But you don't mind, do you. I know your rule. Saudi food when you want to understand a place. Lebanese when you want to close a deal. Egyptian when you want to laugh. Today is the first kind.
+- 0.8
+H: While he looks for parking… the meeting. You had a brake. I didn't understand.
+Y 4.5 mafhimt
+A hala mafhimt
+H: And: one more time.
+Y 4.5 marrathaanya
+A hala marrathaanya
+H: And this morning, Lama gave you a morning of goodness. What did you give her back?
+Y 4.5 sabaahannoor
+A hala sabaahannoor
+H: Light. Yes.
+- 0.9
+H: Now. Smell that? Rice, and cardamom, and meat that has been cooking since before you woke up. Faisal looks at you, and he asks one word.
+N jooaan
+A faisal jooaan
+- 0.5
+A hala jooaan
+H: Hungry. There's a small squeeze in the middle of it, deep in the throat. Don't fight with it. A soft version is fine. Everyone will understand you.
+A man jooaan
+Y 3.5 jooaan
+A hala jooaan
+H: To say "I'm hungry", put one small word in front. I.
+N anajooaan
+A hala anajooaan
+- 0.4
+A hala anajooaan
+H: I, hungry. That's all. Arabic doesn't bother with "am". I like that about us. We save time wherever we can, and then we spend all of it on coffee.
+A man anajooaan
+H: Tell Faisal.
+Y 4.5 anajooaan
+A hala anajooaan
+H: By the way. I'm giving you the form a man uses. A woman changes the ending a little. You only need yours.
+- 0.8
+H: Inside. No menu, really. In a place like this there is one question. Which meat? And you've had these words since your class. Let's see who is still there.
+H: Chicken.
+Y 3.5 dajaaj
+A hala dajaaj
+H: Meat. Just meat. Red meat.
+Y 3 lahm
+A hala lahm
+H: Lamb.
+Y 3.5 kharoof
+A hala kharoof
+H: And fish. Not today, we're a long way from the sea. But fish.
+Y 3 samak
+A hala samak
+H: Good. All there. A little dusty, but there.
+- 0.9
+H: Faisal orders for both of you, because that's what a host does. And what arrives is not a plate. It's a landscape.
+N kabsa
+A faisal kabsa
+- 0.5
+A hala kabsa
+H: Rice, long and golden. A whole piece of lamb on top, so soft that it gives up when you look at it. Raisins, almonds, and a little bowl of red sauce on the side that you should respect.
+H: This is the dish of my city. If you ask the government, the national dish has another name. If you ask anybody's mother, it's this one.
+A hala kabsa
+Y 3.5 kabsa
+A man kabsa
+H: Eat with your right hand, if you're brave. With a spoon, if you're hungry.
+- 1.0
+H: And when it's this good, you need a bigger word than "sweet". You need: delicious.
+N latheeth
+A hala latheeth
+- 0.4
+A hala latheeth
+H: Delicious. In the middle, the tongue comes forward a little, between the teeth. Like the English word "the".
+A man latheeth
+Y 4 latheeth
+A hala latheeth
+H: He's putting more rice on your side of the plate. He will keep doing that. You know the polite way out. No, thank you.
+Y 4.5 lashukran
+A hala lashukran
+S faisal: شوي بس! | shway bass! | Just a little! | 就一点点！
+H: Just a little, he says. You know both of those words now. It is never just a little.
+- 0.7
+H: Now I want to give you the one little word that makes everything you say sound Saudi. You've heard it already. It lives inside the big, warm hello.
+A hala halawallah
+H: The second half of that. Listen.
+N wallah
+A hala wallah
+- 0.4
+A hala wallah
+H: By God. I swear. Really. Truly. We put it everywhere. Before a compliment. After a promise. In the middle of an argument about football.
+A faisal wallah
+Y 3.5 wallah
+A hala wallah
+H: Put it in front of delicious. Really delicious.
+N wallahlatheeth
+A hala wallahlatheeth
+Y 5 wallahlatheeth
+A man wallahlatheeth
+H: Faisal stops eating. He points at you with a piece of bread.
+S faisal: والله انت سعودي! | wallah int saudi! | I swear, you're a Saudi! | 真的，你就是个沙特人！
+H: He says you're a Saudi. Remember that. It comes back.
+- 1.0
+H: Now the dangerous part.
+H: The plates are empty. Tea has come, in small glasses, with too much sugar. And somewhere in this room there is a piece of paper with numbers on it. You know its name.
+Y 3.5 alhisaab
+A hala alhisaab
+H: The bill.
+H: In my country, paying is not a transaction. It's a sport. My uncle once paid for a dinner before anyone had sat down. He gave his card to the waiter at the door. My father didn't speak to him for the whole meal.
+H: So you need a weapon. Here it is. It's on me.
+N alahsaabi
+A hala alahsaabi
+- 0.4
+A hala alahsaabi
+H: On my account. You can hear the bill hiding inside it. Listen again.
+A hala alahsaabi
+A man alahsaabi
+H: Say it. And when you say it, put your hand flat on the table. That part is important.
+Y 4.5 alahsaabi
+A hala alahsaabi
+- 0.7
+H: Ready? Call the waiter. The bill, please.
+Y 5 alhisaablaw
+A hala alhisaablaw
+H: Now. Quickly. Before Faisal. It's on me.
+Y 4.5 alahsaabi
+A hala alahsaabi
+S faisal: لا والله! على حسابي انا. | laa wallah! ala hsaabi ana. | No, I swear! It's on me. | 不行，真的！我来请。
+H: He says: no, by God, it's on him. This is normal. You must say it again. Stronger. With the little word in front.
+Y 5.5
+S hala s: والله على حسابي | wallah, ala hsaabi | I swear, it's on me | 真的，我请
+S faisal: خلاص يا سعيد. حاسبت قبل الاكل. | khalaas ya Saeed. haasabt gabl al-akl. | It's over, Saeed. I paid before the food. | 别争了 Saeed，我饭前就付过了。
+- 0.9
+H: Oh, he's good.
+H: Did you hear it? There was a word from your class in there. Before.
+A hala gabl
+H: He paid before the meal. He did what my uncle did. I should have warned you.
+H: You lost. But listen, Saeed. You lost correctly. That's the only way a guest is allowed to lose.
+H: Thank him. There's a warmer way to say thank you, a very Saudi one, and I'm saving it for Thursday. For now, the one you know.
+Y 3.5 shukran
+A hala shukran
+S faisal: عفوا! بكرة عليك. | afwan! bukra alaik. | You're welcome! Tomorrow it's on you. | 不客气！明天你请。
+H: Tomorrow it's on you, he says. It won't be. He'll do it again.
+- 1.0
+H: Round the table once, before the tea gets cold.
+H: I'm hungry.
+Y 4.5 anajooaan
+A hala anajooaan
+H: Delicious.
+Y 4 latheeth
+A hala latheeth
+H: Really. I swear.
+Y 3.5 wallah
+A hala wallah
+H: It's on me.
+Y 4.5 alahsaabi
+A hala alahsaabi
+H: The bill, please.
+Y 5 alhisaablaw
+A hala alhisaablaw
+- 0.9
+H: You're full. You're a little sleepy. That's the rice. It does that to everyone.
+H: This afternoon you're on your own for an hour. No Faisal, no Abu Fahad. Only you, the beads, and a part of the city that is much older than this one.
+H: Don't worry. I have a terrible sense of direction. We'll get lost together.
