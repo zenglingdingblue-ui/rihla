@@ -1,0 +1,51 @@
+#! ch06
+#title Fog on the Great Wall
+#zh 长城上的雾
+#blurb He came. It was cold, you could see nothing, and it was a perfect day.
+#zhblurb 他真的来了。很冷，什么都看不见，却是完美的一天。
+
+H: Warm-up. The gift.
+R man hadiyyalik
+R yasser shukranhadiyya
+R man anasaeed
+H: And then he came. Yasser, in a T-shirt, on the Great Wall, in fog so thick you couldn't see the next tower. Your country first.
+D yasser asseen
+H: And where you're standing. The wall of China.
+D yasser soor
+M yasser asseen
+M yasser soor
+H: He looks around at all that white, and he's delighted anyway.
+A yasser mashallah
+H: It's cold up here. You have the word.
+R yasser bard
+H: He wants a picture. Of course he does.
+D yasser soora
+S yasser: يلا صورة! | yalla soora! | Come on, a photo! | 来，拍张照！
+M yasser soora
+H: Halfway up, he's out of breath. Are you tired?
+R man taabaan
+H: He laughs. And he says the thing he says when it matters. I'm with you.
+D yasser anamaak
+M yasser anamaak
+- 0.5
+H: All of it. You first.
+R yasser asseen
+R yasser soor
+R yasser soora
+R yasser anamaak
+H: The day again. Just listen.
+A yasser mashallah
+A yasser soor
+A man bard
+S yasser: يلا صورة! | yalla soora! | Come on, a photo! | 来，拍张照！
+A man yalla
+A yasser anamaak
+H: Your turn. Tell him: let's go.
+Y 3 yalla
+A hala yalla
+H: Ears only.
+M yasser soor
+M yasser anamaak
+M yasser soora
+M yasser mabrook
+H: You have the photo. Three men in the fog, hands under their chins. Keep it.

@@ -1,0 +1,47 @@
+#! ch05
+#title The Gift
+#zh 礼物
+#blurb You brought him something from China. Three sentences, and one of them is your own name.
+#zhblurb 你从中国给他带了点东西。三句话，其中一句就是你的名字。
+
+H: Warm-up. The good news.
+R yasser mabrook
+R man ybaarik
+R yasser mumtaaz
+H: You have a small box in your hands. From China, for Yasser. The word for it:
+D man hadiyya
+H: Hold it out. This is a gift for you.
+D man hadiyyalik
+M man hadiyya
+M man hadiyyalik
+H: He opens it. Slowly. Saudis open gifts slowly.
+A yasser mashallah
+H: And he thanks you. Thank you for the gift.
+D yasser shukranhadiyya
+M yasser shukranhadiyya
+H: He says it's lovely. You know this one.
+R yasser marrahilu
+H: Now the best sentence of the season. I'm happy. Listen closely.
+D man anasaeed
+H: Did you hear it? Happy is your name. Every time you say this, you say: I am Saeed.
+M man anasaeed
+- 0.5
+H: All of it. You first.
+R man hadiyya
+R man hadiyyalik
+R yasser shukranhadiyya
+R man anasaeed
+H: The real moment. Give him the box.
+Y 5.5 hadiyyalik
+A hala hadiyyalik
+S yasser: ما شاء الله! شكرا على الهدية يا صديقي. | maa shaa' allah! shukran 'ala l-hadiyya ya sadeegi. | Wonderful! Thank you for the gift, my friend. | 太好了！谢谢你的礼物，我的朋友。
+H: Tell him you're happy.
+Y 4.5 anasaeed
+A hala anasaeed
+S yasser: وانا سعيد. | w-ana sa'eed. | And I'm happy too. | 我也很高兴。
+H: Ears only.
+M yasser shukranhadiyya
+M man hadiyya
+M man anasaeed
+M yasser najaah
+H: He says he has never seen your country. You know what happens next.

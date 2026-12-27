@@ -1,0 +1,55 @@
+#! ch07
+#title The Words He Uses Most
+#zh 他最常说的词
+#blurb Millions of people listen to Yasser talk. Here are six words you'll hear in every talk he gives.
+#zhblurb 有上亿人听过 Yasser 讲话。这六个词，他每场都会说。
+
+H: Warm-up. The Wall.
+R yasser soor
+R yasser anamaak
+R yasser mabrook
+H: You know what your friend does. He stands on a stage and talks, and millions listen. You can't follow a talk yet. But you can catch his words. Start with the smallest. He says it all the time. OK. Right, then.
+D yasser tayyib
+H: Before he was famous, he was this. A teacher.
+D yasser muallim
+M yasser tayyib
+M yasser muallim
+H: And this is his whole subject. One word. A relationship.
+D yasser alaaga
+H: It starts deep in the throat. A soft version is fine.
+M yasser alaaga
+H: Relationships with whom? People.
+D yasser annaas
+H: Why does it matter? Because of this. Life.
+D yasser alhayaah
+M yasser annaas
+M yasser alhayaah
+H: And what holds it together. Trust. In Riyadh, with a g.
+D yasser aththiga
+M yasser aththiga
+- 0.5
+H: Put two of them side by side, and you have the idea in two words. Life is relationships.
+D man hayaahalaagaat
+- 0.5
+H: All of it. You first.
+R yasser tayyib
+R yasser muallim
+R yasser alaaga
+R yasser annaas
+R yasser alhayaah
+R yasser aththiga
+R man hayaahalaagaat
+H: Now imagine him on the stage. Just catch the words as they pass.
+A yasser tayyib
+A yasser annaas
+A yasser alaaga
+A yasser alhayaah
+A yasser aththiga
+A yasser tayyib
+H: Ears only.
+M yasser alaaga
+M yasser aththiga
+M yasser annaas
+M man hayaahalaagaat
+M yasser ynaasibik
+H: Next time you see him, say one of these. Watch his face.

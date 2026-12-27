@@ -1,0 +1,55 @@
+#! ch08
+#title Until Riyadh
+#zh 利雅得见
+#blurb He wants to see Shanghai. You want him to come. Four phrases to end on.
+#zhblurb 他想去上海看看。你想请他来。用四句话收尾。
+
+H: Last one. Warm-up from the Wall.
+R yasser soor
+R yasser soora
+R yasser anamaak
+H: At the airport he tells you his wish.
+D yasser azoor
+M yasser azoor
+H: You're the host of a whole country now. One word. Come!
+D man taaal
+R man hayyak
+H: He answers the way he answers every plan.
+D yasser biithnillah
+M yasser biithnillah
+M man taaal
+H: You know its cousin. God willing.
+R man inshallah
+H: He has a talk to give next week. Wish him luck.
+D man bittawfeeg
+H: And the goodbye between friends. See you in Riyadh.
+D yasser ashoofik
+M man bittawfeeg
+M yasser ashoofik
+- 0.5
+H: All of it. You first.
+R yasser azoor
+R man taaal
+R yasser biithnillah
+R man bittawfeeg
+R yasser ashoofik
+H: The goodbye. He speaks, you answer.
+S yasser: ابغى ازور الصين مرة ثانية. | abgha azoor as-seen marra thaanya. | I want to visit China again. | 我想再来一次中国。
+Y 3 taaal
+A hala taaal
+A yasser biithnillah
+H: Wish him luck.
+Y 4 bittawfeeg
+A hala bittawfeeg
+A yasser ashoofik
+Y 4.5 fiamaanillah
+A hala fiamaanillah
+H: Now the whole season in one minute. Ears only.
+M yasser marhaba
+M yasser ynaasibik
+M man ahlan
+M yasser mabrook
+M man hadiyyalik
+M yasser anamaak
+M yasser biithnillah
+H: That's a friendship, in about forty words. Start again from one whenever you like. I'll be here.

@@ -1,0 +1,54 @@
+#! ch03
+#title Welcome, Welcome
+#zh 欢迎，欢迎
+#blurb Yasser walks into your office. Now you are the host.
+#zhblurb Yasser 走进你的办公室。这一次，你是主人。
+
+H: Sunday, four o'clock. Before he arrives, the plan.
+R yasser alahad
+R yasser saaaarba
+R yasser ynaasibik
+H: The door opens. He greets you first.
+A yasser salaam
+Y 4.5 wsalaam
+A hala wsalaam
+H: Today you're the host. So you say the big welcome.
+D man ahlan
+H: And he gives it back to you.
+D yasser ahlanbik
+M man ahlan
+M yasser ahlanbik
+H: You know the warmer Saudi one too.
+R man hayyak
+H: Open hand. Offer him a seat.
+R man tfaddal
+H: A host asks one question before anything else. Coffee or tea?
+D man gahwawalla
+S yasser: قهوة لو سمحت. | gahwa, law samaht. | Coffee, please. | 咖啡，麻烦你。
+M yasser gahwalaw
+H: Then he asks about you.
+A yasser keefhaalik
+Y 5 bkhair
+A hala bkhair
+H: Ask him back.
+R man keefhaalik
+- 0.5
+H: The whole welcome, start to finish. You speak first.
+R man ahlan
+R yasser ahlanbik
+R man tfaddal
+R man gahwawalla
+R man keefhaalik
+H: Now just listen to the two of you.
+A yasser salaam
+A man wsalaam
+A man ahlan
+A yasser ahlanbik
+A man tfaddal
+A man gahwawalla
+A yasser gahwalaw
+H: Ears only.
+M man gahwawalla
+M yasser ahlanbik
+M yasser marhaba
+H: He's smiling. He has news about your students.

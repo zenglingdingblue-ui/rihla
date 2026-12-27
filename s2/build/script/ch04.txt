@@ -1,0 +1,52 @@
+#! ch04
+#title Mabrook
+#zh 恭喜
+#blurb The students stood up and spoke English. Yasser was in the front row.
+#zhblurb 孩子们站上台讲了英语。Yasser 就坐在第一排。
+
+H: Warm-up. You're the host.
+R man ahlan
+R man gahwawalla
+R yasser sadeegi
+H: Last night your students gave their speeches. In English. On a stage. Yasser was there. Listen to his message.
+S yasser: مبروك يا صديقي! نجاح! | mabrook ya sadeegi! najaah! | Congratulations, my friend! A success! | 恭喜你我的朋友！成功了！
+H: The word everyone says at every good moment. Congratulations.
+D yasser mabrook
+H: There's a fixed answer. God bless you.
+D man ybaarik
+M yasser mabrook
+M man ybaarik
+H: What was last night? A success.
+D yasser najaah
+H: And how were the students?
+D yasser attullaab
+D yasser mumtaaz
+M yasser najaah
+M yasser mumtaaz
+H: Then he says something a friend says. I'm proud.
+D yasser fakhoor
+- 0.5
+H: Everything. You first.
+R yasser mabrook
+R man ybaarik
+R yasser najaah
+R yasser attullaab
+R yasser mumtaaz
+R yasser fakhoor
+H: Now the real exchange. He congratulates you. You answer.
+A yasser mabrook
+Y 5.5 ybaarik
+A hala ybaarik
+S yasser: الطلاب ممتاز. انا فخور. | at-tullaab mumtaaz. ana fakhoor. | The students are excellent. I'm proud. | 学生们太棒了。我很骄傲。
+H: Thank him.
+Y 3 shukran
+A hala shukran
+H: Ears only.
+M yasser fakhoor
+M yasser attullaab
+M man ybaarik
+M yasser ynaasibik
+H: One more time, because you'll hear it at every wedding, every new job, every baby.
+R yasser mabrook
+R man ybaarik
+H: Next time, bring something. A guest never comes with empty hands.

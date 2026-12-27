@@ -1,0 +1,47 @@
+#! ch02
+#title Does Sunday Suit You?
+#zh 星期天方便吗？
+#blurb Setting a meeting the Saudi way: a day, an hour, and one polite question.
+#zhblurb 用沙特人的方式约时间：哪天、几点，再加一句客气的问话。
+
+H: Quick warm-up. Yesterday's message.
+R yasser marhaba
+R yasser sadeegi
+R yasser akhbaarik
+H: Good. Now Yasser wants to meet. Listen.
+S yasser: يناسبك يوم الاحد؟ الساعة اربع العصر؟ | ynaasibik yoom al-ahad? as-saa'a arba' al-'asr? | Does Sunday suit you? Four in the afternoon? | 星期天你方便吗？下午四点？
+H: He always asks it this way. Does that suit you?
+D yasser ynaasibik
+H: The day. Sunday. The first day of the Saudi week.
+D yasser alahad
+M yasser ynaasibik
+H: The hour. Four o'clock.
+D yasser saaaarba
+H: And the part of the day. Afternoon.
+D yasser alasr
+M yasser alahad
+M yasser saaaarba
+H: You ask where. He says: at the office.
+R man ween
+D yasser filmaktab
+- 0.5
+H: All of it. English first, you speak.
+R yasser ynaasibik
+R yasser alahad
+R yasser saaaarba
+R yasser alasr
+R yasser filmaktab
+H: Listen to him again.
+S yasser: يناسبك يوم الاحد؟ الساعة اربع العصر؟ | ynaasibik yoom al-ahad? as-saa'a arba' al-'asr? | Does Sunday suit you? Four in the afternoon? | 星期天你方便吗？下午四点？
+H: Say yes. OK. God willing.
+Y 3 tamaam
+A hala tamaam
+Y 4 inshallah
+A hala inshallah
+H: Now you tell Faisal you're busy then. I have an appointment.
+R man indimawid
+H: Ears only.
+M yasser alasr
+M yasser filmaktab
+M yasser ynaasibik
+H: Sunday. Four. The office. He'll be on time. He always is.
